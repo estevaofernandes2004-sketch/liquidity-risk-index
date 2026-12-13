@@ -1,0 +1,20 @@
+block,label,series,2018Q3–2018Q4,2019Q4–2020Q4,2022Q3–2022Q4,2023Q1–2023Q4 (rate shock),2022Q3–2023Q4 (claim)
+standards,credit standards (section 3),Z_ST,40.0,28.0,30.0,0.0,10.0
+price,"margins, average loans",MAL_TC,-20.0,-4.0,-10.0,-30.0,-23.333333333333332
+price,"margins, riskier loans",MRL_TC,-10.0,8.0,10.0,0.0,3.3333333333333335
+price,non-interest charges,NIC_TC,0.0,0.0,0.0,0.0,0.0
+non-price,collateral requirements,CRQ_TC,10.0,0.0,0.0,0.0,0.0
+non-price,loan-to-value ratio,LVR_TC,10.0,20.0,0.0,0.0,0.0
+non-price,maturity,MTY_TC,40.0,0.0,10.0,0.0,3.3333333333333335
+non-price,other loan size limits,OSL_TC,40.0,8.0,0.0,0.0,0.0
+non-price,overall terms and conditions,O_TC,30.0,12.0,0.0,0.0,0.0
+factors,cost of funds: balance sheet constraints,BSC_ST,-10.0,0.0,,,
+factors,cost of funds: capital position,CP_ST,,,0.0,0.0,0.0
+factors,cost of funds: liquidity position,LP_ST,,,0.0,0.0,0.0
+factors,cost of funds: market financing,MF_ST,,,0.0,0.0,0.0
+factors,competition: other banks,BC_ST,-20.0,0.0,0.0,-15.0,-10.0
+factors,competition: non-banks,NBC_ST,0.0,0.0,0.0,0.0,0.0
+factors,risk perception: general economic activity,GEA_ST,-10.0,28.0,40.0,20.0,26.666666666666668
+factors,risk perception: housing market prospects,HMP_ST,0.0,0.0,-10.0,0.0,-3.3333333333333335
+factors,risk perception: borrower creditworthiness,CWB_ST,0.0,8.0,0.0,5.0,3.3333333333333335
+factors,risk tolerance,RTO_ST,0.0,24.0,0.0,0.0,0.0

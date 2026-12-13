@@ -1,0 +1,5 @@
+version,shared rows,judged rounds run,ridge vs A,ridge vs A passes,ridge vs ref,ridge vs ref passes,gb vs A,gb vs A passes,gb vs ref,gb vs ref passes
+main: dense set,658,4,-0.7949174492655311,False,-0.6349065755088945,False,-0.040833691905955094,False,0.01884009279907528,False
+chg_rate only,658,4,-0.17601241140236867,False,-0.0711748471042768,False,0.014492417579739292,False,0.07099420816919633,False
+ridge alpha = 10 (municipal Model A also at alpha = 10),658,4,-0.7720161513455333,False,-0.6053348973526824,False,-0.040833691905955316,False,0.01884009279907528,False
+all mainland municipalities,1350,4,-0.7946782630188822,False,-0.6457674787026442,False,-0.061426373796099165,False,-0.008501463268291376,False

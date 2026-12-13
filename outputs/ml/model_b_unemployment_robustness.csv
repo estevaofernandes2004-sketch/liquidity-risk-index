@@ -1,0 +1,6 @@
+version,shared rows,judged rounds run,ridge vs A,ridge vs ref,ridge passes vs A,ridge passes vs ref,gb vs A,gb vs ref,gb passes vs A,gb passes vs ref
+main,88,4,0.09131961914615916,0.015036966918297257,False,False,0.05002285975118814,-0.07445888632045694,False,False
+chg_unemployment only (forecast without knowing the future),88,4,0.009347730799040832,-0.07381636531491953,False,False,0.010631815712030757,-0.11901159766067715,False,False
+chg_unemployment one quarter earlier (publication lag),88,4,0.059660623156123416,-0.01927976465388226,False,False,0.046387228984227535,-0.0785709176730407,False,False
+ridge alpha = 10 (Model A also at alpha = 10),88,4,0.05646026309261054,0.05344358133439053,False,False,0.05002285975118803,-0.07445888632045694,False,False
+"national unemployment (Portugal), same value in the five regions (D9)",88,4,0.0505654239607608,-0.0291384951544007,False,False,0.034828310955588915,-0.0916444766734894,False,False

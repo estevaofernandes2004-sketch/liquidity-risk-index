@@ -1,0 +1,1283 @@
+period,group,series,value,label
+2002Q4,terms,MAL_TC,40.0,"margins, average loans"
+2003Q1,terms,MAL_TC,0.0,"margins, average loans"
+2003Q2,terms,MAL_TC,0.0,"margins, average loans"
+2003Q3,terms,MAL_TC,20.0,"margins, average loans"
+2003Q4,terms,MAL_TC,40.0,"margins, average loans"
+2004Q1,terms,MAL_TC,20.0,"margins, average loans"
+2004Q2,terms,MAL_TC,-20.0,"margins, average loans"
+2004Q3,terms,MAL_TC,-20.0,"margins, average loans"
+2004Q4,terms,MAL_TC,-20.0,"margins, average loans"
+2005Q1,terms,MAL_TC,-60.0,"margins, average loans"
+2005Q2,terms,MAL_TC,-20.0,"margins, average loans"
+2005Q3,terms,MAL_TC,-20.0,"margins, average loans"
+2005Q4,terms,MAL_TC,0.0,"margins, average loans"
+2006Q1,terms,MAL_TC,-20.0,"margins, average loans"
+2006Q2,terms,MAL_TC,-60.0,"margins, average loans"
+2006Q3,terms,MAL_TC,-80.0,"margins, average loans"
+2006Q4,terms,MAL_TC,-40.0,"margins, average loans"
+2007Q1,terms,MAL_TC,-20.0,"margins, average loans"
+2007Q2,terms,MAL_TC,0.0,"margins, average loans"
+2007Q3,terms,MAL_TC,20.0,"margins, average loans"
+2007Q4,terms,MAL_TC,60.0,"margins, average loans"
+2008Q1,terms,MAL_TC,80.0,"margins, average loans"
+2008Q2,terms,MAL_TC,60.0,"margins, average loans"
+2008Q3,terms,MAL_TC,80.0,"margins, average loans"
+2008Q4,terms,MAL_TC,100.0,"margins, average loans"
+2009Q1,terms,MAL_TC,100.0,"margins, average loans"
+2009Q2,terms,MAL_TC,80.0,"margins, average loans"
+2009Q3,terms,MAL_TC,60.0,"margins, average loans"
+2009Q4,terms,MAL_TC,60.0,"margins, average loans"
+2010Q1,terms,MAL_TC,100.0,"margins, average loans"
+2010Q2,terms,MAL_TC,100.0,"margins, average loans"
+2010Q3,terms,MAL_TC,80.0,"margins, average loans"
+2010Q4,terms,MAL_TC,80.0,"margins, average loans"
+2011Q1,terms,MAL_TC,100.0,"margins, average loans"
+2011Q2,terms,MAL_TC,100.0,"margins, average loans"
+2011Q3,terms,MAL_TC,80.0,"margins, average loans"
+2011Q4,terms,MAL_TC,60.0,"margins, average loans"
+2012Q1,terms,MAL_TC,40.0,"margins, average loans"
+2012Q2,terms,MAL_TC,20.0,"margins, average loans"
+2012Q3,terms,MAL_TC,20.0,"margins, average loans"
+2012Q4,terms,MAL_TC,20.0,"margins, average loans"
+2013Q1,terms,MAL_TC,0.0,"margins, average loans"
+2013Q2,terms,MAL_TC,0.0,"margins, average loans"
+2013Q3,terms,MAL_TC,-20.0,"margins, average loans"
+2013Q4,terms,MAL_TC,-20.0,"margins, average loans"
+2014Q1,terms,MAL_TC,-20.0,"margins, average loans"
+2014Q2,terms,MAL_TC,-40.0,"margins, average loans"
+2014Q3,terms,MAL_TC,-60.0,"margins, average loans"
+2014Q4,terms,MAL_TC,-20.0,"margins, average loans"
+2015Q1,terms,MAL_TC,-100.0,"margins, average loans"
+2015Q2,terms,MAL_TC,-80.0,"margins, average loans"
+2015Q3,terms,MAL_TC,-60.0,"margins, average loans"
+2015Q4,terms,MAL_TC,-20.0,"margins, average loans"
+2016Q1,terms,MAL_TC,0.0,"margins, average loans"
+2016Q2,terms,MAL_TC,-40.0,"margins, average loans"
+2016Q3,terms,MAL_TC,-40.0,"margins, average loans"
+2016Q4,terms,MAL_TC,-40.0,"margins, average loans"
+2017Q1,terms,MAL_TC,0.0,"margins, average loans"
+2017Q2,terms,MAL_TC,0.0,"margins, average loans"
+2017Q3,terms,MAL_TC,0.0,"margins, average loans"
+2017Q4,terms,MAL_TC,0.0,"margins, average loans"
+2018Q1,terms,MAL_TC,0.0,"margins, average loans"
+2018Q2,terms,MAL_TC,-20.0,"margins, average loans"
+2018Q3,terms,MAL_TC,-20.0,"margins, average loans"
+2018Q4,terms,MAL_TC,-20.0,"margins, average loans"
+2019Q1,terms,MAL_TC,-20.0,"margins, average loans"
+2019Q2,terms,MAL_TC,0.0,"margins, average loans"
+2019Q3,terms,MAL_TC,-20.0,"margins, average loans"
+2019Q4,terms,MAL_TC,-20.0,"margins, average loans"
+2020Q1,terms,MAL_TC,0.0,"margins, average loans"
+2020Q2,terms,MAL_TC,20.0,"margins, average loans"
+2020Q3,terms,MAL_TC,0.0,"margins, average loans"
+2020Q4,terms,MAL_TC,-20.0,"margins, average loans"
+2021Q1,terms,MAL_TC,0.0,"margins, average loans"
+2021Q2,terms,MAL_TC,-20.0,"margins, average loans"
+2021Q3,terms,MAL_TC,-20.0,"margins, average loans"
+2021Q4,terms,MAL_TC,-20.0,"margins, average loans"
+2022Q1,terms,MAL_TC,0.0,"margins, average loans"
+2022Q2,terms,MAL_TC,-20.0,"margins, average loans"
+2022Q3,terms,MAL_TC,0.0,"margins, average loans"
+2022Q4,terms,MAL_TC,-20.0,"margins, average loans"
+2023Q1,terms,MAL_TC,-20.0,"margins, average loans"
+2023Q2,terms,MAL_TC,-60.0,"margins, average loans"
+2023Q3,terms,MAL_TC,0.0,"margins, average loans"
+2023Q4,terms,MAL_TC,-40.0,"margins, average loans"
+2024Q1,terms,MAL_TC,-20.0,"margins, average loans"
+2024Q2,terms,MAL_TC,0.0,"margins, average loans"
+2024Q3,terms,MAL_TC,0.0,"margins, average loans"
+2024Q4,terms,MAL_TC,-20.0,"margins, average loans"
+2025Q1,terms,MAL_TC,-20.0,"margins, average loans"
+2025Q2,terms,MAL_TC,-20.0,"margins, average loans"
+2025Q3,terms,MAL_TC,0.0,"margins, average loans"
+2025Q4,terms,MAL_TC,0.0,"margins, average loans"
+2026Q1,terms,MAL_TC,0.0,"margins, average loans"
+2026Q2,terms,MAL_TC,-20.0,"margins, average loans"
+2026Q3,terms,MAL_TC,0.0,"margins, average loans"
+2002Q4,terms,MRL_TC,60.0,"margins, riskier loans"
+2003Q1,terms,MRL_TC,40.0,"margins, riskier loans"
+2003Q2,terms,MRL_TC,40.0,"margins, riskier loans"
+2003Q3,terms,MRL_TC,20.0,"margins, riskier loans"
+2003Q4,terms,MRL_TC,60.0,"margins, riskier loans"
+2004Q1,terms,MRL_TC,20.0,"margins, riskier loans"
+2004Q2,terms,MRL_TC,20.0,"margins, riskier loans"
+2004Q3,terms,MRL_TC,20.0,"margins, riskier loans"
+2004Q4,terms,MRL_TC,20.0,"margins, riskier loans"
+2005Q1,terms,MRL_TC,0.0,"margins, riskier loans"
+2005Q2,terms,MRL_TC,0.0,"margins, riskier loans"
+2005Q3,terms,MRL_TC,20.0,"margins, riskier loans"
+2005Q4,terms,MRL_TC,20.0,"margins, riskier loans"
+2006Q1,terms,MRL_TC,20.0,"margins, riskier loans"
+2006Q2,terms,MRL_TC,20.0,"margins, riskier loans"
+2006Q3,terms,MRL_TC,-20.0,"margins, riskier loans"
+2006Q4,terms,MRL_TC,0.0,"margins, riskier loans"
+2007Q1,terms,MRL_TC,0.0,"margins, riskier loans"
+2007Q2,terms,MRL_TC,0.0,"margins, riskier loans"
+2007Q3,terms,MRL_TC,40.0,"margins, riskier loans"
+2007Q4,terms,MRL_TC,80.0,"margins, riskier loans"
+2008Q1,terms,MRL_TC,80.0,"margins, riskier loans"
+2008Q2,terms,MRL_TC,80.0,"margins, riskier loans"
+2008Q3,terms,MRL_TC,80.0,"margins, riskier loans"
+2008Q4,terms,MRL_TC,100.0,"margins, riskier loans"
+2009Q1,terms,MRL_TC,100.0,"margins, riskier loans"
+2009Q2,terms,MRL_TC,80.0,"margins, riskier loans"
+2009Q3,terms,MRL_TC,80.0,"margins, riskier loans"
+2009Q4,terms,MRL_TC,60.0,"margins, riskier loans"
+2010Q1,terms,MRL_TC,100.0,"margins, riskier loans"
+2010Q2,terms,MRL_TC,100.0,"margins, riskier loans"
+2010Q3,terms,MRL_TC,80.0,"margins, riskier loans"
+2010Q4,terms,MRL_TC,100.0,"margins, riskier loans"
+2011Q1,terms,MRL_TC,100.0,"margins, riskier loans"
+2011Q2,terms,MRL_TC,100.0,"margins, riskier loans"
+2011Q3,terms,MRL_TC,80.0,"margins, riskier loans"
+2011Q4,terms,MRL_TC,100.0,"margins, riskier loans"
+2012Q1,terms,MRL_TC,80.0,"margins, riskier loans"
+2012Q2,terms,MRL_TC,80.0,"margins, riskier loans"
+2012Q3,terms,MRL_TC,60.0,"margins, riskier loans"
+2012Q4,terms,MRL_TC,60.0,"margins, riskier loans"
+2013Q1,terms,MRL_TC,40.0,"margins, riskier loans"
+2013Q2,terms,MRL_TC,20.0,"margins, riskier loans"
+2013Q3,terms,MRL_TC,20.0,"margins, riskier loans"
+2013Q4,terms,MRL_TC,20.0,"margins, riskier loans"
+2014Q1,terms,MRL_TC,0.0,"margins, riskier loans"
+2014Q2,terms,MRL_TC,0.0,"margins, riskier loans"
+2014Q3,terms,MRL_TC,0.0,"margins, riskier loans"
+2014Q4,terms,MRL_TC,0.0,"margins, riskier loans"
+2015Q1,terms,MRL_TC,0.0,"margins, riskier loans"
+2015Q2,terms,MRL_TC,-20.0,"margins, riskier loans"
+2015Q3,terms,MRL_TC,0.0,"margins, riskier loans"
+2015Q4,terms,MRL_TC,0.0,"margins, riskier loans"
+2016Q1,terms,MRL_TC,0.0,"margins, riskier loans"
+2016Q2,terms,MRL_TC,-20.0,"margins, riskier loans"
+2016Q3,terms,MRL_TC,0.0,"margins, riskier loans"
+2016Q4,terms,MRL_TC,0.0,"margins, riskier loans"
+2017Q1,terms,MRL_TC,0.0,"margins, riskier loans"
+2017Q2,terms,MRL_TC,0.0,"margins, riskier loans"
+2017Q3,terms,MRL_TC,0.0,"margins, riskier loans"
+2017Q4,terms,MRL_TC,0.0,"margins, riskier loans"
+2018Q1,terms,MRL_TC,0.0,"margins, riskier loans"
+2018Q2,terms,MRL_TC,-20.0,"margins, riskier loans"
+2018Q3,terms,MRL_TC,0.0,"margins, riskier loans"
+2018Q4,terms,MRL_TC,-20.0,"margins, riskier loans"
+2019Q1,terms,MRL_TC,0.0,"margins, riskier loans"
+2019Q2,terms,MRL_TC,0.0,"margins, riskier loans"
+2019Q3,terms,MRL_TC,0.0,"margins, riskier loans"
+2019Q4,terms,MRL_TC,20.0,"margins, riskier loans"
+2020Q1,terms,MRL_TC,0.0,"margins, riskier loans"
+2020Q2,terms,MRL_TC,20.0,"margins, riskier loans"
+2020Q3,terms,MRL_TC,0.0,"margins, riskier loans"
+2020Q4,terms,MRL_TC,0.0,"margins, riskier loans"
+2021Q1,terms,MRL_TC,20.0,"margins, riskier loans"
+2021Q2,terms,MRL_TC,0.0,"margins, riskier loans"
+2021Q3,terms,MRL_TC,0.0,"margins, riskier loans"
+2021Q4,terms,MRL_TC,0.0,"margins, riskier loans"
+2022Q1,terms,MRL_TC,0.0,"margins, riskier loans"
+2022Q2,terms,MRL_TC,20.0,"margins, riskier loans"
+2022Q3,terms,MRL_TC,0.0,"margins, riskier loans"
+2022Q4,terms,MRL_TC,20.0,"margins, riskier loans"
+2023Q1,terms,MRL_TC,0.0,"margins, riskier loans"
+2023Q2,terms,MRL_TC,20.0,"margins, riskier loans"
+2023Q3,terms,MRL_TC,0.0,"margins, riskier loans"
+2023Q4,terms,MRL_TC,-20.0,"margins, riskier loans"
+2024Q1,terms,MRL_TC,20.0,"margins, riskier loans"
+2024Q2,terms,MRL_TC,0.0,"margins, riskier loans"
+2024Q3,terms,MRL_TC,0.0,"margins, riskier loans"
+2024Q4,terms,MRL_TC,0.0,"margins, riskier loans"
+2025Q1,terms,MRL_TC,0.0,"margins, riskier loans"
+2025Q2,terms,MRL_TC,0.0,"margins, riskier loans"
+2025Q3,terms,MRL_TC,0.0,"margins, riskier loans"
+2025Q4,terms,MRL_TC,0.0,"margins, riskier loans"
+2026Q1,terms,MRL_TC,0.0,"margins, riskier loans"
+2026Q2,terms,MRL_TC,-20.0,"margins, riskier loans"
+2026Q3,terms,MRL_TC,0.0,"margins, riskier loans"
+2002Q4,terms,NIC_TC,20.0,non-interest charges
+2003Q1,terms,NIC_TC,40.0,non-interest charges
+2003Q2,terms,NIC_TC,0.0,non-interest charges
+2003Q3,terms,NIC_TC,0.0,non-interest charges
+2003Q4,terms,NIC_TC,40.0,non-interest charges
+2004Q1,terms,NIC_TC,20.0,non-interest charges
+2004Q2,terms,NIC_TC,0.0,non-interest charges
+2004Q3,terms,NIC_TC,0.0,non-interest charges
+2004Q4,terms,NIC_TC,20.0,non-interest charges
+2005Q1,terms,NIC_TC,-20.0,non-interest charges
+2005Q2,terms,NIC_TC,-20.0,non-interest charges
+2005Q3,terms,NIC_TC,0.0,non-interest charges
+2005Q4,terms,NIC_TC,0.0,non-interest charges
+2006Q1,terms,NIC_TC,0.0,non-interest charges
+2006Q2,terms,NIC_TC,0.0,non-interest charges
+2006Q3,terms,NIC_TC,0.0,non-interest charges
+2006Q4,terms,NIC_TC,-20.0,non-interest charges
+2007Q1,terms,NIC_TC,20.0,non-interest charges
+2007Q2,terms,NIC_TC,-60.0,non-interest charges
+2007Q3,terms,NIC_TC,-40.0,non-interest charges
+2007Q4,terms,NIC_TC,20.0,non-interest charges
+2008Q1,terms,NIC_TC,20.0,non-interest charges
+2008Q2,terms,NIC_TC,20.0,non-interest charges
+2008Q3,terms,NIC_TC,40.0,non-interest charges
+2008Q4,terms,NIC_TC,0.0,non-interest charges
+2009Q1,terms,NIC_TC,0.0,non-interest charges
+2009Q2,terms,NIC_TC,20.0,non-interest charges
+2009Q3,terms,NIC_TC,20.0,non-interest charges
+2009Q4,terms,NIC_TC,0.0,non-interest charges
+2010Q1,terms,NIC_TC,20.0,non-interest charges
+2010Q2,terms,NIC_TC,40.0,non-interest charges
+2010Q3,terms,NIC_TC,20.0,non-interest charges
+2010Q4,terms,NIC_TC,40.0,non-interest charges
+2011Q1,terms,NIC_TC,60.0,non-interest charges
+2011Q2,terms,NIC_TC,100.0,non-interest charges
+2011Q3,terms,NIC_TC,100.0,non-interest charges
+2011Q4,terms,NIC_TC,20.0,non-interest charges
+2012Q1,terms,NIC_TC,20.0,non-interest charges
+2012Q2,terms,NIC_TC,20.0,non-interest charges
+2012Q3,terms,NIC_TC,0.0,non-interest charges
+2012Q4,terms,NIC_TC,0.0,non-interest charges
+2013Q1,terms,NIC_TC,0.0,non-interest charges
+2013Q2,terms,NIC_TC,0.0,non-interest charges
+2013Q3,terms,NIC_TC,0.0,non-interest charges
+2013Q4,terms,NIC_TC,-20.0,non-interest charges
+2014Q1,terms,NIC_TC,0.0,non-interest charges
+2014Q2,terms,NIC_TC,0.0,non-interest charges
+2014Q3,terms,NIC_TC,0.0,non-interest charges
+2014Q4,terms,NIC_TC,0.0,non-interest charges
+2015Q1,terms,NIC_TC,0.0,non-interest charges
+2015Q2,terms,NIC_TC,0.0,non-interest charges
+2015Q3,terms,NIC_TC,0.0,non-interest charges
+2015Q4,terms,NIC_TC,0.0,non-interest charges
+2016Q1,terms,NIC_TC,0.0,non-interest charges
+2016Q2,terms,NIC_TC,0.0,non-interest charges
+2016Q3,terms,NIC_TC,0.0,non-interest charges
+2016Q4,terms,NIC_TC,0.0,non-interest charges
+2017Q1,terms,NIC_TC,0.0,non-interest charges
+2017Q2,terms,NIC_TC,0.0,non-interest charges
+2017Q3,terms,NIC_TC,0.0,non-interest charges
+2017Q4,terms,NIC_TC,0.0,non-interest charges
+2018Q1,terms,NIC_TC,0.0,non-interest charges
+2018Q2,terms,NIC_TC,0.0,non-interest charges
+2018Q3,terms,NIC_TC,0.0,non-interest charges
+2018Q4,terms,NIC_TC,0.0,non-interest charges
+2019Q1,terms,NIC_TC,0.0,non-interest charges
+2019Q2,terms,NIC_TC,0.0,non-interest charges
+2019Q3,terms,NIC_TC,0.0,non-interest charges
+2019Q4,terms,NIC_TC,0.0,non-interest charges
+2020Q1,terms,NIC_TC,0.0,non-interest charges
+2020Q2,terms,NIC_TC,0.0,non-interest charges
+2020Q3,terms,NIC_TC,0.0,non-interest charges
+2020Q4,terms,NIC_TC,0.0,non-interest charges
+2021Q1,terms,NIC_TC,0.0,non-interest charges
+2021Q2,terms,NIC_TC,0.0,non-interest charges
+2021Q3,terms,NIC_TC,0.0,non-interest charges
+2021Q4,terms,NIC_TC,0.0,non-interest charges
+2022Q1,terms,NIC_TC,0.0,non-interest charges
+2022Q2,terms,NIC_TC,0.0,non-interest charges
+2022Q3,terms,NIC_TC,0.0,non-interest charges
+2022Q4,terms,NIC_TC,0.0,non-interest charges
+2023Q1,terms,NIC_TC,0.0,non-interest charges
+2023Q2,terms,NIC_TC,0.0,non-interest charges
+2023Q3,terms,NIC_TC,0.0,non-interest charges
+2023Q4,terms,NIC_TC,0.0,non-interest charges
+2024Q1,terms,NIC_TC,0.0,non-interest charges
+2024Q2,terms,NIC_TC,0.0,non-interest charges
+2024Q3,terms,NIC_TC,0.0,non-interest charges
+2024Q4,terms,NIC_TC,0.0,non-interest charges
+2025Q1,terms,NIC_TC,0.0,non-interest charges
+2025Q2,terms,NIC_TC,0.0,non-interest charges
+2025Q3,terms,NIC_TC,0.0,non-interest charges
+2025Q4,terms,NIC_TC,0.0,non-interest charges
+2026Q1,terms,NIC_TC,0.0,non-interest charges
+2026Q2,terms,NIC_TC,0.0,non-interest charges
+2026Q3,terms,NIC_TC,0.0,non-interest charges
+2002Q4,terms,CRQ_TC,0.0,collateral requirements
+2003Q1,terms,CRQ_TC,0.0,collateral requirements
+2003Q2,terms,CRQ_TC,-20.0,collateral requirements
+2003Q3,terms,CRQ_TC,-20.0,collateral requirements
+2003Q4,terms,CRQ_TC,20.0,collateral requirements
+2004Q1,terms,CRQ_TC,0.0,collateral requirements
+2004Q2,terms,CRQ_TC,20.0,collateral requirements
+2004Q3,terms,CRQ_TC,0.0,collateral requirements
+2004Q4,terms,CRQ_TC,0.0,collateral requirements
+2005Q1,terms,CRQ_TC,0.0,collateral requirements
+2005Q2,terms,CRQ_TC,0.0,collateral requirements
+2005Q3,terms,CRQ_TC,0.0,collateral requirements
+2005Q4,terms,CRQ_TC,0.0,collateral requirements
+2006Q1,terms,CRQ_TC,0.0,collateral requirements
+2006Q2,terms,CRQ_TC,0.0,collateral requirements
+2006Q3,terms,CRQ_TC,0.0,collateral requirements
+2006Q4,terms,CRQ_TC,0.0,collateral requirements
+2007Q1,terms,CRQ_TC,20.0,collateral requirements
+2007Q2,terms,CRQ_TC,0.0,collateral requirements
+2007Q3,terms,CRQ_TC,20.0,collateral requirements
+2007Q4,terms,CRQ_TC,20.0,collateral requirements
+2008Q1,terms,CRQ_TC,40.0,collateral requirements
+2008Q2,terms,CRQ_TC,40.0,collateral requirements
+2008Q3,terms,CRQ_TC,40.0,collateral requirements
+2008Q4,terms,CRQ_TC,40.0,collateral requirements
+2009Q1,terms,CRQ_TC,40.0,collateral requirements
+2009Q2,terms,CRQ_TC,40.0,collateral requirements
+2009Q3,terms,CRQ_TC,0.0,collateral requirements
+2009Q4,terms,CRQ_TC,0.0,collateral requirements
+2010Q1,terms,CRQ_TC,20.0,collateral requirements
+2010Q2,terms,CRQ_TC,20.0,collateral requirements
+2010Q3,terms,CRQ_TC,20.0,collateral requirements
+2010Q4,terms,CRQ_TC,40.0,collateral requirements
+2011Q1,terms,CRQ_TC,40.0,collateral requirements
+2011Q2,terms,CRQ_TC,40.0,collateral requirements
+2011Q3,terms,CRQ_TC,40.0,collateral requirements
+2011Q4,terms,CRQ_TC,40.0,collateral requirements
+2012Q1,terms,CRQ_TC,40.0,collateral requirements
+2012Q2,terms,CRQ_TC,20.0,collateral requirements
+2012Q3,terms,CRQ_TC,20.0,collateral requirements
+2012Q4,terms,CRQ_TC,20.0,collateral requirements
+2013Q1,terms,CRQ_TC,0.0,collateral requirements
+2013Q2,terms,CRQ_TC,0.0,collateral requirements
+2013Q3,terms,CRQ_TC,0.0,collateral requirements
+2013Q4,terms,CRQ_TC,0.0,collateral requirements
+2014Q1,terms,CRQ_TC,0.0,collateral requirements
+2014Q2,terms,CRQ_TC,0.0,collateral requirements
+2014Q3,terms,CRQ_TC,0.0,collateral requirements
+2014Q4,terms,CRQ_TC,0.0,collateral requirements
+2015Q1,terms,CRQ_TC,0.0,collateral requirements
+2015Q2,terms,CRQ_TC,0.0,collateral requirements
+2015Q3,terms,CRQ_TC,0.0,collateral requirements
+2015Q4,terms,CRQ_TC,0.0,collateral requirements
+2016Q1,terms,CRQ_TC,0.0,collateral requirements
+2016Q2,terms,CRQ_TC,0.0,collateral requirements
+2016Q3,terms,CRQ_TC,0.0,collateral requirements
+2016Q4,terms,CRQ_TC,0.0,collateral requirements
+2017Q1,terms,CRQ_TC,0.0,collateral requirements
+2017Q2,terms,CRQ_TC,0.0,collateral requirements
+2017Q3,terms,CRQ_TC,0.0,collateral requirements
+2017Q4,terms,CRQ_TC,0.0,collateral requirements
+2018Q1,terms,CRQ_TC,0.0,collateral requirements
+2018Q2,terms,CRQ_TC,0.0,collateral requirements
+2018Q3,terms,CRQ_TC,20.0,collateral requirements
+2018Q4,terms,CRQ_TC,0.0,collateral requirements
+2019Q1,terms,CRQ_TC,0.0,collateral requirements
+2019Q2,terms,CRQ_TC,0.0,collateral requirements
+2019Q3,terms,CRQ_TC,0.0,collateral requirements
+2019Q4,terms,CRQ_TC,0.0,collateral requirements
+2020Q1,terms,CRQ_TC,0.0,collateral requirements
+2020Q2,terms,CRQ_TC,0.0,collateral requirements
+2020Q3,terms,CRQ_TC,0.0,collateral requirements
+2020Q4,terms,CRQ_TC,0.0,collateral requirements
+2021Q1,terms,CRQ_TC,0.0,collateral requirements
+2021Q2,terms,CRQ_TC,0.0,collateral requirements
+2021Q3,terms,CRQ_TC,0.0,collateral requirements
+2021Q4,terms,CRQ_TC,0.0,collateral requirements
+2022Q1,terms,CRQ_TC,0.0,collateral requirements
+2022Q2,terms,CRQ_TC,0.0,collateral requirements
+2022Q3,terms,CRQ_TC,0.0,collateral requirements
+2022Q4,terms,CRQ_TC,0.0,collateral requirements
+2023Q1,terms,CRQ_TC,0.0,collateral requirements
+2023Q2,terms,CRQ_TC,0.0,collateral requirements
+2023Q3,terms,CRQ_TC,0.0,collateral requirements
+2023Q4,terms,CRQ_TC,0.0,collateral requirements
+2024Q1,terms,CRQ_TC,0.0,collateral requirements
+2024Q2,terms,CRQ_TC,0.0,collateral requirements
+2024Q3,terms,CRQ_TC,0.0,collateral requirements
+2024Q4,terms,CRQ_TC,0.0,collateral requirements
+2025Q1,terms,CRQ_TC,0.0,collateral requirements
+2025Q2,terms,CRQ_TC,0.0,collateral requirements
+2025Q3,terms,CRQ_TC,0.0,collateral requirements
+2025Q4,terms,CRQ_TC,0.0,collateral requirements
+2026Q1,terms,CRQ_TC,0.0,collateral requirements
+2026Q2,terms,CRQ_TC,0.0,collateral requirements
+2026Q3,terms,CRQ_TC,0.0,collateral requirements
+2002Q4,terms,LVR_TC,60.0,loan-to-value ratio
+2003Q1,terms,LVR_TC,-20.0,loan-to-value ratio
+2003Q2,terms,LVR_TC,20.0,loan-to-value ratio
+2003Q3,terms,LVR_TC,20.0,loan-to-value ratio
+2003Q4,terms,LVR_TC,60.0,loan-to-value ratio
+2004Q1,terms,LVR_TC,40.0,loan-to-value ratio
+2004Q2,terms,LVR_TC,20.0,loan-to-value ratio
+2004Q3,terms,LVR_TC,0.0,loan-to-value ratio
+2004Q4,terms,LVR_TC,0.0,loan-to-value ratio
+2005Q1,terms,LVR_TC,-20.0,loan-to-value ratio
+2005Q2,terms,LVR_TC,0.0,loan-to-value ratio
+2005Q3,terms,LVR_TC,20.0,loan-to-value ratio
+2005Q4,terms,LVR_TC,0.0,loan-to-value ratio
+2006Q1,terms,LVR_TC,-20.0,loan-to-value ratio
+2006Q2,terms,LVR_TC,0.0,loan-to-value ratio
+2006Q3,terms,LVR_TC,-20.0,loan-to-value ratio
+2006Q4,terms,LVR_TC,-20.0,loan-to-value ratio
+2007Q1,terms,LVR_TC,-20.0,loan-to-value ratio
+2007Q2,terms,LVR_TC,0.0,loan-to-value ratio
+2007Q3,terms,LVR_TC,20.0,loan-to-value ratio
+2007Q4,terms,LVR_TC,40.0,loan-to-value ratio
+2008Q1,terms,LVR_TC,60.0,loan-to-value ratio
+2008Q2,terms,LVR_TC,60.0,loan-to-value ratio
+2008Q3,terms,LVR_TC,60.0,loan-to-value ratio
+2008Q4,terms,LVR_TC,60.0,loan-to-value ratio
+2009Q1,terms,LVR_TC,80.0,loan-to-value ratio
+2009Q2,terms,LVR_TC,40.0,loan-to-value ratio
+2009Q3,terms,LVR_TC,40.0,loan-to-value ratio
+2009Q4,terms,LVR_TC,40.0,loan-to-value ratio
+2010Q1,terms,LVR_TC,40.0,loan-to-value ratio
+2010Q2,terms,LVR_TC,60.0,loan-to-value ratio
+2010Q3,terms,LVR_TC,40.0,loan-to-value ratio
+2010Q4,terms,LVR_TC,60.0,loan-to-value ratio
+2011Q1,terms,LVR_TC,100.0,loan-to-value ratio
+2011Q2,terms,LVR_TC,80.0,loan-to-value ratio
+2011Q3,terms,LVR_TC,80.0,loan-to-value ratio
+2011Q4,terms,LVR_TC,60.0,loan-to-value ratio
+2012Q1,terms,LVR_TC,60.0,loan-to-value ratio
+2012Q2,terms,LVR_TC,40.0,loan-to-value ratio
+2012Q3,terms,LVR_TC,20.0,loan-to-value ratio
+2012Q4,terms,LVR_TC,0.0,loan-to-value ratio
+2013Q1,terms,LVR_TC,0.0,loan-to-value ratio
+2013Q2,terms,LVR_TC,0.0,loan-to-value ratio
+2013Q3,terms,LVR_TC,0.0,loan-to-value ratio
+2013Q4,terms,LVR_TC,0.0,loan-to-value ratio
+2014Q1,terms,LVR_TC,0.0,loan-to-value ratio
+2014Q2,terms,LVR_TC,0.0,loan-to-value ratio
+2014Q3,terms,LVR_TC,0.0,loan-to-value ratio
+2014Q4,terms,LVR_TC,0.0,loan-to-value ratio
+2015Q1,terms,LVR_TC,20.0,loan-to-value ratio
+2015Q2,terms,LVR_TC,20.0,loan-to-value ratio
+2015Q3,terms,LVR_TC,0.0,loan-to-value ratio
+2015Q4,terms,LVR_TC,0.0,loan-to-value ratio
+2016Q1,terms,LVR_TC,0.0,loan-to-value ratio
+2016Q2,terms,LVR_TC,0.0,loan-to-value ratio
+2016Q3,terms,LVR_TC,0.0,loan-to-value ratio
+2016Q4,terms,LVR_TC,0.0,loan-to-value ratio
+2017Q1,terms,LVR_TC,0.0,loan-to-value ratio
+2017Q2,terms,LVR_TC,0.0,loan-to-value ratio
+2017Q3,terms,LVR_TC,0.0,loan-to-value ratio
+2017Q4,terms,LVR_TC,0.0,loan-to-value ratio
+2018Q1,terms,LVR_TC,-20.0,loan-to-value ratio
+2018Q2,terms,LVR_TC,0.0,loan-to-value ratio
+2018Q3,terms,LVR_TC,40.0,loan-to-value ratio
+2018Q4,terms,LVR_TC,-20.0,loan-to-value ratio
+2019Q1,terms,LVR_TC,0.0,loan-to-value ratio
+2019Q2,terms,LVR_TC,-20.0,loan-to-value ratio
+2019Q3,terms,LVR_TC,0.0,loan-to-value ratio
+2019Q4,terms,LVR_TC,20.0,loan-to-value ratio
+2020Q1,terms,LVR_TC,20.0,loan-to-value ratio
+2020Q2,terms,LVR_TC,40.0,loan-to-value ratio
+2020Q3,terms,LVR_TC,20.0,loan-to-value ratio
+2020Q4,terms,LVR_TC,0.0,loan-to-value ratio
+2021Q1,terms,LVR_TC,0.0,loan-to-value ratio
+2021Q2,terms,LVR_TC,0.0,loan-to-value ratio
+2021Q3,terms,LVR_TC,0.0,loan-to-value ratio
+2021Q4,terms,LVR_TC,0.0,loan-to-value ratio
+2022Q1,terms,LVR_TC,0.0,loan-to-value ratio
+2022Q2,terms,LVR_TC,0.0,loan-to-value ratio
+2022Q3,terms,LVR_TC,0.0,loan-to-value ratio
+2022Q4,terms,LVR_TC,0.0,loan-to-value ratio
+2023Q1,terms,LVR_TC,0.0,loan-to-value ratio
+2023Q2,terms,LVR_TC,0.0,loan-to-value ratio
+2023Q3,terms,LVR_TC,0.0,loan-to-value ratio
+2023Q4,terms,LVR_TC,0.0,loan-to-value ratio
+2024Q1,terms,LVR_TC,0.0,loan-to-value ratio
+2024Q2,terms,LVR_TC,0.0,loan-to-value ratio
+2024Q3,terms,LVR_TC,0.0,loan-to-value ratio
+2024Q4,terms,LVR_TC,0.0,loan-to-value ratio
+2025Q1,terms,LVR_TC,-20.0,loan-to-value ratio
+2025Q2,terms,LVR_TC,0.0,loan-to-value ratio
+2025Q3,terms,LVR_TC,0.0,loan-to-value ratio
+2025Q4,terms,LVR_TC,0.0,loan-to-value ratio
+2026Q1,terms,LVR_TC,0.0,loan-to-value ratio
+2026Q2,terms,LVR_TC,0.0,loan-to-value ratio
+2026Q3,terms,LVR_TC,0.0,loan-to-value ratio
+2002Q4,terms,MTY_TC,-40.0,maturity
+2003Q1,terms,MTY_TC,0.0,maturity
+2003Q2,terms,MTY_TC,0.0,maturity
+2003Q3,terms,MTY_TC,0.0,maturity
+2003Q4,terms,MTY_TC,-20.0,maturity
+2004Q1,terms,MTY_TC,0.0,maturity
+2004Q2,terms,MTY_TC,-20.0,maturity
+2004Q3,terms,MTY_TC,-40.0,maturity
+2004Q4,terms,MTY_TC,-40.0,maturity
+2005Q1,terms,MTY_TC,-40.0,maturity
+2005Q2,terms,MTY_TC,-20.0,maturity
+2005Q3,terms,MTY_TC,-40.0,maturity
+2005Q4,terms,MTY_TC,-40.0,maturity
+2006Q1,terms,MTY_TC,-40.0,maturity
+2006Q2,terms,MTY_TC,0.0,maturity
+2006Q3,terms,MTY_TC,-20.0,maturity
+2006Q4,terms,MTY_TC,-20.0,maturity
+2007Q1,terms,MTY_TC,-20.0,maturity
+2007Q2,terms,MTY_TC,-40.0,maturity
+2007Q3,terms,MTY_TC,-20.0,maturity
+2007Q4,terms,MTY_TC,0.0,maturity
+2008Q1,terms,MTY_TC,20.0,maturity
+2008Q2,terms,MTY_TC,20.0,maturity
+2008Q3,terms,MTY_TC,20.0,maturity
+2008Q4,terms,MTY_TC,0.0,maturity
+2009Q1,terms,MTY_TC,0.0,maturity
+2009Q2,terms,MTY_TC,0.0,maturity
+2009Q3,terms,MTY_TC,0.0,maturity
+2009Q4,terms,MTY_TC,0.0,maturity
+2010Q1,terms,MTY_TC,20.0,maturity
+2010Q2,terms,MTY_TC,40.0,maturity
+2010Q3,terms,MTY_TC,20.0,maturity
+2010Q4,terms,MTY_TC,40.0,maturity
+2011Q1,terms,MTY_TC,60.0,maturity
+2011Q2,terms,MTY_TC,60.0,maturity
+2011Q3,terms,MTY_TC,80.0,maturity
+2011Q4,terms,MTY_TC,40.0,maturity
+2012Q1,terms,MTY_TC,20.0,maturity
+2012Q2,terms,MTY_TC,0.0,maturity
+2012Q3,terms,MTY_TC,0.0,maturity
+2012Q4,terms,MTY_TC,0.0,maturity
+2013Q1,terms,MTY_TC,0.0,maturity
+2013Q2,terms,MTY_TC,0.0,maturity
+2013Q3,terms,MTY_TC,0.0,maturity
+2013Q4,terms,MTY_TC,0.0,maturity
+2014Q1,terms,MTY_TC,0.0,maturity
+2014Q2,terms,MTY_TC,0.0,maturity
+2014Q3,terms,MTY_TC,0.0,maturity
+2014Q4,terms,MTY_TC,0.0,maturity
+2015Q1,terms,MTY_TC,0.0,maturity
+2015Q2,terms,MTY_TC,0.0,maturity
+2015Q3,terms,MTY_TC,0.0,maturity
+2015Q4,terms,MTY_TC,0.0,maturity
+2016Q1,terms,MTY_TC,0.0,maturity
+2016Q2,terms,MTY_TC,0.0,maturity
+2016Q3,terms,MTY_TC,0.0,maturity
+2016Q4,terms,MTY_TC,0.0,maturity
+2017Q1,terms,MTY_TC,0.0,maturity
+2017Q2,terms,MTY_TC,-20.0,maturity
+2017Q3,terms,MTY_TC,0.0,maturity
+2017Q4,terms,MTY_TC,0.0,maturity
+2018Q1,terms,MTY_TC,0.0,maturity
+2018Q2,terms,MTY_TC,0.0,maturity
+2018Q3,terms,MTY_TC,60.0,maturity
+2018Q4,terms,MTY_TC,20.0,maturity
+2019Q1,terms,MTY_TC,0.0,maturity
+2019Q2,terms,MTY_TC,0.0,maturity
+2019Q3,terms,MTY_TC,0.0,maturity
+2019Q4,terms,MTY_TC,0.0,maturity
+2020Q1,terms,MTY_TC,0.0,maturity
+2020Q2,terms,MTY_TC,0.0,maturity
+2020Q3,terms,MTY_TC,0.0,maturity
+2020Q4,terms,MTY_TC,0.0,maturity
+2021Q1,terms,MTY_TC,20.0,maturity
+2021Q2,terms,MTY_TC,0.0,maturity
+2021Q3,terms,MTY_TC,20.0,maturity
+2021Q4,terms,MTY_TC,0.0,maturity
+2022Q1,terms,MTY_TC,20.0,maturity
+2022Q2,terms,MTY_TC,20.0,maturity
+2022Q3,terms,MTY_TC,0.0,maturity
+2022Q4,terms,MTY_TC,20.0,maturity
+2023Q1,terms,MTY_TC,0.0,maturity
+2023Q2,terms,MTY_TC,0.0,maturity
+2023Q3,terms,MTY_TC,0.0,maturity
+2023Q4,terms,MTY_TC,0.0,maturity
+2024Q1,terms,MTY_TC,0.0,maturity
+2024Q2,terms,MTY_TC,0.0,maturity
+2024Q3,terms,MTY_TC,20.0,maturity
+2024Q4,terms,MTY_TC,0.0,maturity
+2025Q1,terms,MTY_TC,0.0,maturity
+2025Q2,terms,MTY_TC,0.0,maturity
+2025Q3,terms,MTY_TC,0.0,maturity
+2025Q4,terms,MTY_TC,0.0,maturity
+2026Q1,terms,MTY_TC,0.0,maturity
+2026Q2,terms,MTY_TC,0.0,maturity
+2026Q3,terms,MTY_TC,-20.0,maturity
+2015Q1,terms,OSL_TC,0.0,other loan size limits
+2015Q2,terms,OSL_TC,0.0,other loan size limits
+2015Q3,terms,OSL_TC,0.0,other loan size limits
+2015Q4,terms,OSL_TC,0.0,other loan size limits
+2016Q1,terms,OSL_TC,0.0,other loan size limits
+2016Q2,terms,OSL_TC,0.0,other loan size limits
+2016Q3,terms,OSL_TC,0.0,other loan size limits
+2016Q4,terms,OSL_TC,0.0,other loan size limits
+2017Q1,terms,OSL_TC,0.0,other loan size limits
+2017Q2,terms,OSL_TC,0.0,other loan size limits
+2017Q3,terms,OSL_TC,0.0,other loan size limits
+2017Q4,terms,OSL_TC,0.0,other loan size limits
+2018Q1,terms,OSL_TC,0.0,other loan size limits
+2018Q2,terms,OSL_TC,0.0,other loan size limits
+2018Q3,terms,OSL_TC,60.0,other loan size limits
+2018Q4,terms,OSL_TC,20.0,other loan size limits
+2019Q1,terms,OSL_TC,0.0,other loan size limits
+2019Q2,terms,OSL_TC,0.0,other loan size limits
+2019Q3,terms,OSL_TC,0.0,other loan size limits
+2019Q4,terms,OSL_TC,0.0,other loan size limits
+2020Q1,terms,OSL_TC,0.0,other loan size limits
+2020Q2,terms,OSL_TC,20.0,other loan size limits
+2020Q3,terms,OSL_TC,20.0,other loan size limits
+2020Q4,terms,OSL_TC,0.0,other loan size limits
+2021Q1,terms,OSL_TC,0.0,other loan size limits
+2021Q2,terms,OSL_TC,0.0,other loan size limits
+2021Q3,terms,OSL_TC,0.0,other loan size limits
+2021Q4,terms,OSL_TC,0.0,other loan size limits
+2022Q1,terms,OSL_TC,0.0,other loan size limits
+2022Q2,terms,OSL_TC,0.0,other loan size limits
+2022Q3,terms,OSL_TC,0.0,other loan size limits
+2022Q4,terms,OSL_TC,0.0,other loan size limits
+2023Q1,terms,OSL_TC,0.0,other loan size limits
+2023Q2,terms,OSL_TC,0.0,other loan size limits
+2023Q3,terms,OSL_TC,0.0,other loan size limits
+2023Q4,terms,OSL_TC,0.0,other loan size limits
+2024Q1,terms,OSL_TC,0.0,other loan size limits
+2024Q2,terms,OSL_TC,0.0,other loan size limits
+2024Q3,terms,OSL_TC,0.0,other loan size limits
+2024Q4,terms,OSL_TC,0.0,other loan size limits
+2025Q1,terms,OSL_TC,0.0,other loan size limits
+2025Q2,terms,OSL_TC,0.0,other loan size limits
+2025Q3,terms,OSL_TC,0.0,other loan size limits
+2025Q4,terms,OSL_TC,0.0,other loan size limits
+2026Q1,terms,OSL_TC,0.0,other loan size limits
+2026Q2,terms,OSL_TC,0.0,other loan size limits
+2026Q3,terms,OSL_TC,0.0,other loan size limits
+2015Q1,terms,O_TC,-20.0,overall terms and conditions
+2015Q2,terms,O_TC,-20.0,overall terms and conditions
+2015Q3,terms,O_TC,0.0,overall terms and conditions
+2015Q4,terms,O_TC,0.0,overall terms and conditions
+2016Q1,terms,O_TC,0.0,overall terms and conditions
+2016Q2,terms,O_TC,0.0,overall terms and conditions
+2016Q3,terms,O_TC,0.0,overall terms and conditions
+2016Q4,terms,O_TC,0.0,overall terms and conditions
+2017Q1,terms,O_TC,0.0,overall terms and conditions
+2017Q2,terms,O_TC,0.0,overall terms and conditions
+2017Q3,terms,O_TC,0.0,overall terms and conditions
+2017Q4,terms,O_TC,0.0,overall terms and conditions
+2018Q1,terms,O_TC,0.0,overall terms and conditions
+2018Q2,terms,O_TC,0.0,overall terms and conditions
+2018Q3,terms,O_TC,40.0,overall terms and conditions
+2018Q4,terms,O_TC,20.0,overall terms and conditions
+2019Q1,terms,O_TC,0.0,overall terms and conditions
+2019Q2,terms,O_TC,0.0,overall terms and conditions
+2019Q3,terms,O_TC,0.0,overall terms and conditions
+2019Q4,terms,O_TC,20.0,overall terms and conditions
+2020Q1,terms,O_TC,20.0,overall terms and conditions
+2020Q2,terms,O_TC,20.0,overall terms and conditions
+2020Q3,terms,O_TC,0.0,overall terms and conditions
+2020Q4,terms,O_TC,0.0,overall terms and conditions
+2021Q1,terms,O_TC,0.0,overall terms and conditions
+2021Q2,terms,O_TC,0.0,overall terms and conditions
+2021Q3,terms,O_TC,0.0,overall terms and conditions
+2021Q4,terms,O_TC,0.0,overall terms and conditions
+2022Q1,terms,O_TC,0.0,overall terms and conditions
+2022Q2,terms,O_TC,0.0,overall terms and conditions
+2022Q3,terms,O_TC,0.0,overall terms and conditions
+2022Q4,terms,O_TC,0.0,overall terms and conditions
+2023Q1,terms,O_TC,0.0,overall terms and conditions
+2023Q2,terms,O_TC,0.0,overall terms and conditions
+2023Q3,terms,O_TC,0.0,overall terms and conditions
+2023Q4,terms,O_TC,0.0,overall terms and conditions
+2024Q1,terms,O_TC,0.0,overall terms and conditions
+2024Q2,terms,O_TC,0.0,overall terms and conditions
+2024Q3,terms,O_TC,0.0,overall terms and conditions
+2024Q4,terms,O_TC,0.0,overall terms and conditions
+2025Q1,terms,O_TC,0.0,overall terms and conditions
+2025Q2,terms,O_TC,0.0,overall terms and conditions
+2025Q3,terms,O_TC,0.0,overall terms and conditions
+2025Q4,terms,O_TC,0.0,overall terms and conditions
+2026Q1,terms,O_TC,0.0,overall terms and conditions
+2026Q2,terms,O_TC,0.0,overall terms and conditions
+2026Q3,terms,O_TC,0.0,overall terms and conditions
+2002Q4,factor,BSC_ST,20.0,cost of funds: balance sheet constraints
+2003Q1,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2003Q2,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2003Q3,factor,BSC_ST,40.0,cost of funds: balance sheet constraints
+2003Q4,factor,BSC_ST,20.0,cost of funds: balance sheet constraints
+2004Q1,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2004Q2,factor,BSC_ST,40.0,cost of funds: balance sheet constraints
+2004Q3,factor,BSC_ST,20.0,cost of funds: balance sheet constraints
+2004Q4,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2005Q1,factor,BSC_ST,-20.0,cost of funds: balance sheet constraints
+2005Q2,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2005Q3,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2005Q4,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2006Q1,factor,BSC_ST,20.0,cost of funds: balance sheet constraints
+2006Q2,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2006Q3,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2006Q4,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2007Q1,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2007Q2,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2007Q3,factor,BSC_ST,40.0,cost of funds: balance sheet constraints
+2007Q4,factor,BSC_ST,80.0,cost of funds: balance sheet constraints
+2008Q1,factor,BSC_ST,60.0,cost of funds: balance sheet constraints
+2008Q2,factor,BSC_ST,60.0,cost of funds: balance sheet constraints
+2008Q3,factor,BSC_ST,60.0,cost of funds: balance sheet constraints
+2008Q4,factor,BSC_ST,60.0,cost of funds: balance sheet constraints
+2009Q1,factor,BSC_ST,60.0,cost of funds: balance sheet constraints
+2009Q2,factor,BSC_ST,40.0,cost of funds: balance sheet constraints
+2009Q3,factor,BSC_ST,20.0,cost of funds: balance sheet constraints
+2009Q4,factor,BSC_ST,20.0,cost of funds: balance sheet constraints
+2010Q1,factor,BSC_ST,40.0,cost of funds: balance sheet constraints
+2010Q2,factor,BSC_ST,80.0,cost of funds: balance sheet constraints
+2010Q3,factor,BSC_ST,80.0,cost of funds: balance sheet constraints
+2010Q4,factor,BSC_ST,80.0,cost of funds: balance sheet constraints
+2011Q1,factor,BSC_ST,100.0,cost of funds: balance sheet constraints
+2011Q2,factor,BSC_ST,100.0,cost of funds: balance sheet constraints
+2011Q3,factor,BSC_ST,100.0,cost of funds: balance sheet constraints
+2011Q4,factor,BSC_ST,80.0,cost of funds: balance sheet constraints
+2012Q1,factor,BSC_ST,60.0,cost of funds: balance sheet constraints
+2012Q2,factor,BSC_ST,60.0,cost of funds: balance sheet constraints
+2012Q3,factor,BSC_ST,40.0,cost of funds: balance sheet constraints
+2012Q4,factor,BSC_ST,40.0,cost of funds: balance sheet constraints
+2013Q1,factor,BSC_ST,40.0,cost of funds: balance sheet constraints
+2013Q2,factor,BSC_ST,20.0,cost of funds: balance sheet constraints
+2013Q3,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2013Q4,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2014Q1,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2014Q2,factor,BSC_ST,-20.0,cost of funds: balance sheet constraints
+2014Q3,factor,BSC_ST,20.0,cost of funds: balance sheet constraints
+2014Q4,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2015Q1,factor,BSC_ST,-20.0,cost of funds: balance sheet constraints
+2015Q2,factor,BSC_ST,-20.0,cost of funds: balance sheet constraints
+2015Q3,factor,BSC_ST,-20.0,cost of funds: balance sheet constraints
+2015Q4,factor,BSC_ST,20.0,cost of funds: balance sheet constraints
+2016Q1,factor,BSC_ST,20.0,cost of funds: balance sheet constraints
+2016Q2,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2016Q3,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2016Q4,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2017Q1,factor,BSC_ST,-20.0,cost of funds: balance sheet constraints
+2017Q2,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2017Q3,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2017Q4,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2018Q1,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2018Q2,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2018Q3,factor,BSC_ST,-20.0,cost of funds: balance sheet constraints
+2018Q4,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2019Q1,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2019Q2,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2019Q3,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2019Q4,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2020Q1,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2020Q2,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2020Q3,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2020Q4,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2021Q1,factor,BSC_ST,-20.0,cost of funds: balance sheet constraints
+2021Q2,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2021Q3,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2021Q4,factor,BSC_ST,0.0,cost of funds: balance sheet constraints
+2022Q1,factor,CP_ST,0.0,cost of funds: capital position
+2022Q2,factor,CP_ST,0.0,cost of funds: capital position
+2022Q3,factor,CP_ST,0.0,cost of funds: capital position
+2022Q4,factor,CP_ST,0.0,cost of funds: capital position
+2023Q1,factor,CP_ST,0.0,cost of funds: capital position
+2023Q2,factor,CP_ST,0.0,cost of funds: capital position
+2023Q3,factor,CP_ST,0.0,cost of funds: capital position
+2023Q4,factor,CP_ST,0.0,cost of funds: capital position
+2024Q1,factor,CP_ST,0.0,cost of funds: capital position
+2024Q2,factor,CP_ST,0.0,cost of funds: capital position
+2024Q3,factor,CP_ST,0.0,cost of funds: capital position
+2024Q4,factor,CP_ST,0.0,cost of funds: capital position
+2025Q1,factor,CP_ST,0.0,cost of funds: capital position
+2025Q2,factor,CP_ST,0.0,cost of funds: capital position
+2025Q3,factor,CP_ST,0.0,cost of funds: capital position
+2025Q4,factor,CP_ST,0.0,cost of funds: capital position
+2026Q1,factor,CP_ST,0.0,cost of funds: capital position
+2026Q2,factor,CP_ST,0.0,cost of funds: capital position
+2026Q3,factor,CP_ST,0.0,cost of funds: capital position
+2022Q1,factor,LP_ST,0.0,cost of funds: liquidity position
+2022Q2,factor,LP_ST,0.0,cost of funds: liquidity position
+2022Q3,factor,LP_ST,0.0,cost of funds: liquidity position
+2022Q4,factor,LP_ST,0.0,cost of funds: liquidity position
+2023Q1,factor,LP_ST,0.0,cost of funds: liquidity position
+2023Q2,factor,LP_ST,0.0,cost of funds: liquidity position
+2023Q3,factor,LP_ST,0.0,cost of funds: liquidity position
+2023Q4,factor,LP_ST,0.0,cost of funds: liquidity position
+2024Q1,factor,LP_ST,0.0,cost of funds: liquidity position
+2024Q2,factor,LP_ST,0.0,cost of funds: liquidity position
+2024Q3,factor,LP_ST,0.0,cost of funds: liquidity position
+2024Q4,factor,LP_ST,0.0,cost of funds: liquidity position
+2025Q1,factor,LP_ST,0.0,cost of funds: liquidity position
+2025Q2,factor,LP_ST,0.0,cost of funds: liquidity position
+2025Q3,factor,LP_ST,0.0,cost of funds: liquidity position
+2025Q4,factor,LP_ST,0.0,cost of funds: liquidity position
+2026Q1,factor,LP_ST,0.0,cost of funds: liquidity position
+2026Q2,factor,LP_ST,0.0,cost of funds: liquidity position
+2026Q3,factor,LP_ST,0.0,cost of funds: liquidity position
+2022Q1,factor,MF_ST,0.0,cost of funds: market financing
+2022Q2,factor,MF_ST,0.0,cost of funds: market financing
+2022Q3,factor,MF_ST,0.0,cost of funds: market financing
+2022Q4,factor,MF_ST,0.0,cost of funds: market financing
+2023Q1,factor,MF_ST,0.0,cost of funds: market financing
+2023Q2,factor,MF_ST,0.0,cost of funds: market financing
+2023Q3,factor,MF_ST,0.0,cost of funds: market financing
+2023Q4,factor,MF_ST,0.0,cost of funds: market financing
+2024Q1,factor,MF_ST,0.0,cost of funds: market financing
+2024Q2,factor,MF_ST,0.0,cost of funds: market financing
+2024Q3,factor,MF_ST,0.0,cost of funds: market financing
+2024Q4,factor,MF_ST,0.0,cost of funds: market financing
+2025Q1,factor,MF_ST,0.0,cost of funds: market financing
+2025Q2,factor,MF_ST,0.0,cost of funds: market financing
+2025Q3,factor,MF_ST,0.0,cost of funds: market financing
+2025Q4,factor,MF_ST,0.0,cost of funds: market financing
+2026Q1,factor,MF_ST,0.0,cost of funds: market financing
+2026Q2,factor,MF_ST,0.0,cost of funds: market financing
+2026Q3,factor,MF_ST,0.0,cost of funds: market financing
+2002Q4,factor,BC_ST,20.0,competition: other banks
+2003Q1,factor,BC_ST,0.0,competition: other banks
+2003Q2,factor,BC_ST,-20.0,competition: other banks
+2003Q3,factor,BC_ST,-20.0,competition: other banks
+2003Q4,factor,BC_ST,0.0,competition: other banks
+2004Q1,factor,BC_ST,-40.0,competition: other banks
+2004Q2,factor,BC_ST,-20.0,competition: other banks
+2004Q3,factor,BC_ST,-40.0,competition: other banks
+2004Q4,factor,BC_ST,-40.0,competition: other banks
+2005Q1,factor,BC_ST,-80.0,competition: other banks
+2005Q2,factor,BC_ST,-40.0,competition: other banks
+2005Q3,factor,BC_ST,-60.0,competition: other banks
+2005Q4,factor,BC_ST,-20.0,competition: other banks
+2006Q1,factor,BC_ST,-20.0,competition: other banks
+2006Q2,factor,BC_ST,-40.0,competition: other banks
+2006Q3,factor,BC_ST,-80.0,competition: other banks
+2006Q4,factor,BC_ST,-80.0,competition: other banks
+2007Q1,factor,BC_ST,-40.0,competition: other banks
+2007Q2,factor,BC_ST,-60.0,competition: other banks
+2007Q3,factor,BC_ST,-20.0,competition: other banks
+2007Q4,factor,BC_ST,40.0,competition: other banks
+2008Q1,factor,BC_ST,20.0,competition: other banks
+2008Q2,factor,BC_ST,0.0,competition: other banks
+2008Q3,factor,BC_ST,0.0,competition: other banks
+2008Q4,factor,BC_ST,0.0,competition: other banks
+2009Q1,factor,BC_ST,0.0,competition: other banks
+2009Q2,factor,BC_ST,0.0,competition: other banks
+2009Q3,factor,BC_ST,0.0,competition: other banks
+2009Q4,factor,BC_ST,0.0,competition: other banks
+2010Q1,factor,BC_ST,0.0,competition: other banks
+2010Q2,factor,BC_ST,0.0,competition: other banks
+2010Q3,factor,BC_ST,0.0,competition: other banks
+2010Q4,factor,BC_ST,0.0,competition: other banks
+2011Q1,factor,BC_ST,0.0,competition: other banks
+2011Q2,factor,BC_ST,40.0,competition: other banks
+2011Q3,factor,BC_ST,20.0,competition: other banks
+2011Q4,factor,BC_ST,20.0,competition: other banks
+2012Q1,factor,BC_ST,20.0,competition: other banks
+2012Q2,factor,BC_ST,0.0,competition: other banks
+2012Q3,factor,BC_ST,0.0,competition: other banks
+2012Q4,factor,BC_ST,0.0,competition: other banks
+2013Q1,factor,BC_ST,0.0,competition: other banks
+2013Q2,factor,BC_ST,0.0,competition: other banks
+2013Q3,factor,BC_ST,0.0,competition: other banks
+2013Q4,factor,BC_ST,-20.0,competition: other banks
+2014Q1,factor,BC_ST,0.0,competition: other banks
+2014Q2,factor,BC_ST,0.0,competition: other banks
+2014Q3,factor,BC_ST,-40.0,competition: other banks
+2014Q4,factor,BC_ST,0.0,competition: other banks
+2015Q1,factor,BC_ST,-20.0,competition: other banks
+2015Q2,factor,BC_ST,-20.0,competition: other banks
+2015Q3,factor,BC_ST,0.0,competition: other banks
+2015Q4,factor,BC_ST,-40.0,competition: other banks
+2016Q1,factor,BC_ST,-40.0,competition: other banks
+2016Q2,factor,BC_ST,-20.0,competition: other banks
+2016Q3,factor,BC_ST,-20.0,competition: other banks
+2016Q4,factor,BC_ST,-20.0,competition: other banks
+2017Q1,factor,BC_ST,-40.0,competition: other banks
+2017Q2,factor,BC_ST,-20.0,competition: other banks
+2017Q3,factor,BC_ST,-20.0,competition: other banks
+2017Q4,factor,BC_ST,-20.0,competition: other banks
+2018Q1,factor,BC_ST,-20.0,competition: other banks
+2018Q2,factor,BC_ST,-20.0,competition: other banks
+2018Q3,factor,BC_ST,-20.0,competition: other banks
+2018Q4,factor,BC_ST,-20.0,competition: other banks
+2019Q1,factor,BC_ST,0.0,competition: other banks
+2019Q2,factor,BC_ST,-20.0,competition: other banks
+2019Q3,factor,BC_ST,0.0,competition: other banks
+2019Q4,factor,BC_ST,0.0,competition: other banks
+2020Q1,factor,BC_ST,0.0,competition: other banks
+2020Q2,factor,BC_ST,0.0,competition: other banks
+2020Q3,factor,BC_ST,0.0,competition: other banks
+2020Q4,factor,BC_ST,0.0,competition: other banks
+2021Q1,factor,BC_ST,0.0,competition: other banks
+2021Q2,factor,BC_ST,0.0,competition: other banks
+2021Q3,factor,BC_ST,0.0,competition: other banks
+2021Q4,factor,BC_ST,-20.0,competition: other banks
+2022Q1,factor,BC_ST,0.0,competition: other banks
+2022Q2,factor,BC_ST,-20.0,competition: other banks
+2022Q3,factor,BC_ST,0.0,competition: other banks
+2022Q4,factor,BC_ST,0.0,competition: other banks
+2023Q1,factor,BC_ST,-20.0,competition: other banks
+2023Q2,factor,BC_ST,-20.0,competition: other banks
+2023Q3,factor,BC_ST,0.0,competition: other banks
+2023Q4,factor,BC_ST,-20.0,competition: other banks
+2024Q1,factor,BC_ST,0.0,competition: other banks
+2024Q2,factor,BC_ST,0.0,competition: other banks
+2024Q3,factor,BC_ST,0.0,competition: other banks
+2024Q4,factor,BC_ST,-20.0,competition: other banks
+2025Q1,factor,BC_ST,0.0,competition: other banks
+2025Q2,factor,BC_ST,-20.0,competition: other banks
+2025Q3,factor,BC_ST,-20.0,competition: other banks
+2025Q4,factor,BC_ST,0.0,competition: other banks
+2026Q1,factor,BC_ST,0.0,competition: other banks
+2026Q2,factor,BC_ST,0.0,competition: other banks
+2026Q3,factor,BC_ST,0.0,competition: other banks
+2002Q4,factor,NBC_ST,0.0,competition: non-banks
+2003Q1,factor,NBC_ST,0.0,competition: non-banks
+2003Q2,factor,NBC_ST,0.0,competition: non-banks
+2003Q3,factor,NBC_ST,0.0,competition: non-banks
+2003Q4,factor,NBC_ST,0.0,competition: non-banks
+2004Q1,factor,NBC_ST,0.0,competition: non-banks
+2004Q2,factor,NBC_ST,0.0,competition: non-banks
+2004Q3,factor,NBC_ST,0.0,competition: non-banks
+2004Q4,factor,NBC_ST,0.0,competition: non-banks
+2005Q1,factor,NBC_ST,0.0,competition: non-banks
+2005Q2,factor,NBC_ST,-20.0,competition: non-banks
+2005Q3,factor,NBC_ST,0.0,competition: non-banks
+2005Q4,factor,NBC_ST,0.0,competition: non-banks
+2006Q1,factor,NBC_ST,0.0,competition: non-banks
+2006Q2,factor,NBC_ST,0.0,competition: non-banks
+2006Q3,factor,NBC_ST,0.0,competition: non-banks
+2006Q4,factor,NBC_ST,0.0,competition: non-banks
+2007Q1,factor,NBC_ST,0.0,competition: non-banks
+2007Q2,factor,NBC_ST,-20.0,competition: non-banks
+2007Q3,factor,NBC_ST,0.0,competition: non-banks
+2007Q4,factor,NBC_ST,0.0,competition: non-banks
+2008Q1,factor,NBC_ST,20.0,competition: non-banks
+2008Q2,factor,NBC_ST,0.0,competition: non-banks
+2008Q3,factor,NBC_ST,0.0,competition: non-banks
+2008Q4,factor,NBC_ST,0.0,competition: non-banks
+2009Q1,factor,NBC_ST,0.0,competition: non-banks
+2009Q2,factor,NBC_ST,0.0,competition: non-banks
+2009Q3,factor,NBC_ST,0.0,competition: non-banks
+2009Q4,factor,NBC_ST,0.0,competition: non-banks
+2010Q1,factor,NBC_ST,0.0,competition: non-banks
+2010Q2,factor,NBC_ST,0.0,competition: non-banks
+2010Q3,factor,NBC_ST,0.0,competition: non-banks
+2010Q4,factor,NBC_ST,0.0,competition: non-banks
+2011Q1,factor,NBC_ST,20.0,competition: non-banks
+2011Q2,factor,NBC_ST,0.0,competition: non-banks
+2011Q3,factor,NBC_ST,0.0,competition: non-banks
+2011Q4,factor,NBC_ST,0.0,competition: non-banks
+2012Q1,factor,NBC_ST,0.0,competition: non-banks
+2012Q2,factor,NBC_ST,0.0,competition: non-banks
+2012Q3,factor,NBC_ST,0.0,competition: non-banks
+2012Q4,factor,NBC_ST,0.0,competition: non-banks
+2013Q1,factor,NBC_ST,0.0,competition: non-banks
+2013Q2,factor,NBC_ST,0.0,competition: non-banks
+2013Q3,factor,NBC_ST,0.0,competition: non-banks
+2013Q4,factor,NBC_ST,0.0,competition: non-banks
+2014Q1,factor,NBC_ST,0.0,competition: non-banks
+2014Q2,factor,NBC_ST,0.0,competition: non-banks
+2014Q3,factor,NBC_ST,0.0,competition: non-banks
+2014Q4,factor,NBC_ST,0.0,competition: non-banks
+2015Q1,factor,NBC_ST,0.0,competition: non-banks
+2015Q2,factor,NBC_ST,0.0,competition: non-banks
+2015Q3,factor,NBC_ST,0.0,competition: non-banks
+2015Q4,factor,NBC_ST,-20.0,competition: non-banks
+2016Q1,factor,NBC_ST,-20.0,competition: non-banks
+2016Q2,factor,NBC_ST,0.0,competition: non-banks
+2016Q3,factor,NBC_ST,0.0,competition: non-banks
+2016Q4,factor,NBC_ST,0.0,competition: non-banks
+2017Q1,factor,NBC_ST,0.0,competition: non-banks
+2017Q2,factor,NBC_ST,0.0,competition: non-banks
+2017Q3,factor,NBC_ST,0.0,competition: non-banks
+2017Q4,factor,NBC_ST,0.0,competition: non-banks
+2018Q1,factor,NBC_ST,0.0,competition: non-banks
+2018Q2,factor,NBC_ST,0.0,competition: non-banks
+2018Q3,factor,NBC_ST,0.0,competition: non-banks
+2018Q4,factor,NBC_ST,0.0,competition: non-banks
+2019Q1,factor,NBC_ST,0.0,competition: non-banks
+2019Q2,factor,NBC_ST,0.0,competition: non-banks
+2019Q3,factor,NBC_ST,0.0,competition: non-banks
+2019Q4,factor,NBC_ST,0.0,competition: non-banks
+2020Q1,factor,NBC_ST,0.0,competition: non-banks
+2020Q2,factor,NBC_ST,0.0,competition: non-banks
+2020Q3,factor,NBC_ST,0.0,competition: non-banks
+2020Q4,factor,NBC_ST,0.0,competition: non-banks
+2021Q1,factor,NBC_ST,0.0,competition: non-banks
+2021Q2,factor,NBC_ST,0.0,competition: non-banks
+2021Q3,factor,NBC_ST,0.0,competition: non-banks
+2021Q4,factor,NBC_ST,0.0,competition: non-banks
+2022Q1,factor,NBC_ST,0.0,competition: non-banks
+2022Q2,factor,NBC_ST,0.0,competition: non-banks
+2022Q3,factor,NBC_ST,0.0,competition: non-banks
+2022Q4,factor,NBC_ST,0.0,competition: non-banks
+2023Q1,factor,NBC_ST,0.0,competition: non-banks
+2023Q2,factor,NBC_ST,0.0,competition: non-banks
+2023Q3,factor,NBC_ST,0.0,competition: non-banks
+2023Q4,factor,NBC_ST,0.0,competition: non-banks
+2024Q1,factor,NBC_ST,0.0,competition: non-banks
+2024Q2,factor,NBC_ST,0.0,competition: non-banks
+2024Q3,factor,NBC_ST,0.0,competition: non-banks
+2024Q4,factor,NBC_ST,0.0,competition: non-banks
+2025Q1,factor,NBC_ST,0.0,competition: non-banks
+2025Q2,factor,NBC_ST,0.0,competition: non-banks
+2025Q3,factor,NBC_ST,0.0,competition: non-banks
+2025Q4,factor,NBC_ST,0.0,competition: non-banks
+2026Q1,factor,NBC_ST,0.0,competition: non-banks
+2026Q2,factor,NBC_ST,0.0,competition: non-banks
+2026Q3,factor,NBC_ST,0.0,competition: non-banks
+2002Q4,factor,GEA_ST,80.0,risk perception: general economic activity
+2003Q1,factor,GEA_ST,40.0,risk perception: general economic activity
+2003Q2,factor,GEA_ST,40.0,risk perception: general economic activity
+2003Q3,factor,GEA_ST,40.0,risk perception: general economic activity
+2003Q4,factor,GEA_ST,60.0,risk perception: general economic activity
+2004Q1,factor,GEA_ST,20.0,risk perception: general economic activity
+2004Q2,factor,GEA_ST,-40.0,risk perception: general economic activity
+2004Q3,factor,GEA_ST,-20.0,risk perception: general economic activity
+2004Q4,factor,GEA_ST,20.0,risk perception: general economic activity
+2005Q1,factor,GEA_ST,20.0,risk perception: general economic activity
+2005Q2,factor,GEA_ST,20.0,risk perception: general economic activity
+2005Q3,factor,GEA_ST,40.0,risk perception: general economic activity
+2005Q4,factor,GEA_ST,20.0,risk perception: general economic activity
+2006Q1,factor,GEA_ST,0.0,risk perception: general economic activity
+2006Q2,factor,GEA_ST,0.0,risk perception: general economic activity
+2006Q3,factor,GEA_ST,20.0,risk perception: general economic activity
+2006Q4,factor,GEA_ST,20.0,risk perception: general economic activity
+2007Q1,factor,GEA_ST,0.0,risk perception: general economic activity
+2007Q2,factor,GEA_ST,-20.0,risk perception: general economic activity
+2007Q3,factor,GEA_ST,20.0,risk perception: general economic activity
+2007Q4,factor,GEA_ST,60.0,risk perception: general economic activity
+2008Q1,factor,GEA_ST,80.0,risk perception: general economic activity
+2008Q2,factor,GEA_ST,100.0,risk perception: general economic activity
+2008Q3,factor,GEA_ST,100.0,risk perception: general economic activity
+2008Q4,factor,GEA_ST,100.0,risk perception: general economic activity
+2009Q1,factor,GEA_ST,100.0,risk perception: general economic activity
+2009Q2,factor,GEA_ST,100.0,risk perception: general economic activity
+2009Q3,factor,GEA_ST,40.0,risk perception: general economic activity
+2009Q4,factor,GEA_ST,60.0,risk perception: general economic activity
+2010Q1,factor,GEA_ST,60.0,risk perception: general economic activity
+2010Q2,factor,GEA_ST,80.0,risk perception: general economic activity
+2010Q3,factor,GEA_ST,80.0,risk perception: general economic activity
+2010Q4,factor,GEA_ST,80.0,risk perception: general economic activity
+2011Q1,factor,GEA_ST,100.0,risk perception: general economic activity
+2011Q2,factor,GEA_ST,100.0,risk perception: general economic activity
+2011Q3,factor,GEA_ST,100.0,risk perception: general economic activity
+2011Q4,factor,GEA_ST,100.0,risk perception: general economic activity
+2012Q1,factor,GEA_ST,80.0,risk perception: general economic activity
+2012Q2,factor,GEA_ST,100.0,risk perception: general economic activity
+2012Q3,factor,GEA_ST,100.0,risk perception: general economic activity
+2012Q4,factor,GEA_ST,80.0,risk perception: general economic activity
+2013Q1,factor,GEA_ST,60.0,risk perception: general economic activity
+2013Q2,factor,GEA_ST,40.0,risk perception: general economic activity
+2013Q3,factor,GEA_ST,0.0,risk perception: general economic activity
+2013Q4,factor,GEA_ST,-20.0,risk perception: general economic activity
+2014Q1,factor,GEA_ST,-20.0,risk perception: general economic activity
+2014Q2,factor,GEA_ST,-40.0,risk perception: general economic activity
+2014Q3,factor,GEA_ST,0.0,risk perception: general economic activity
+2014Q4,factor,GEA_ST,-20.0,risk perception: general economic activity
+2015Q1,factor,GEA_ST,-60.0,risk perception: general economic activity
+2015Q2,factor,GEA_ST,-60.0,risk perception: general economic activity
+2015Q3,factor,GEA_ST,-60.0,risk perception: general economic activity
+2015Q4,factor,GEA_ST,-20.0,risk perception: general economic activity
+2016Q1,factor,GEA_ST,0.0,risk perception: general economic activity
+2016Q2,factor,GEA_ST,0.0,risk perception: general economic activity
+2016Q3,factor,GEA_ST,0.0,risk perception: general economic activity
+2016Q4,factor,GEA_ST,0.0,risk perception: general economic activity
+2017Q1,factor,GEA_ST,0.0,risk perception: general economic activity
+2017Q2,factor,GEA_ST,0.0,risk perception: general economic activity
+2017Q3,factor,GEA_ST,0.0,risk perception: general economic activity
+2017Q4,factor,GEA_ST,0.0,risk perception: general economic activity
+2018Q1,factor,GEA_ST,0.0,risk perception: general economic activity
+2018Q2,factor,GEA_ST,0.0,risk perception: general economic activity
+2018Q3,factor,GEA_ST,0.0,risk perception: general economic activity
+2018Q4,factor,GEA_ST,-20.0,risk perception: general economic activity
+2019Q1,factor,GEA_ST,0.0,risk perception: general economic activity
+2019Q2,factor,GEA_ST,0.0,risk perception: general economic activity
+2019Q3,factor,GEA_ST,0.0,risk perception: general economic activity
+2019Q4,factor,GEA_ST,0.0,risk perception: general economic activity
+2020Q1,factor,GEA_ST,0.0,risk perception: general economic activity
+2020Q2,factor,GEA_ST,80.0,risk perception: general economic activity
+2020Q3,factor,GEA_ST,40.0,risk perception: general economic activity
+2020Q4,factor,GEA_ST,20.0,risk perception: general economic activity
+2021Q1,factor,GEA_ST,20.0,risk perception: general economic activity
+2021Q2,factor,GEA_ST,0.0,risk perception: general economic activity
+2021Q3,factor,GEA_ST,0.0,risk perception: general economic activity
+2021Q4,factor,GEA_ST,0.0,risk perception: general economic activity
+2022Q1,factor,GEA_ST,0.0,risk perception: general economic activity
+2022Q2,factor,GEA_ST,20.0,risk perception: general economic activity
+2022Q3,factor,GEA_ST,20.0,risk perception: general economic activity
+2022Q4,factor,GEA_ST,60.0,risk perception: general economic activity
+2023Q1,factor,GEA_ST,0.0,risk perception: general economic activity
+2023Q2,factor,GEA_ST,20.0,risk perception: general economic activity
+2023Q3,factor,GEA_ST,40.0,risk perception: general economic activity
+2023Q4,factor,GEA_ST,20.0,risk perception: general economic activity
+2024Q1,factor,GEA_ST,0.0,risk perception: general economic activity
+2024Q2,factor,GEA_ST,0.0,risk perception: general economic activity
+2024Q3,factor,GEA_ST,0.0,risk perception: general economic activity
+2024Q4,factor,GEA_ST,0.0,risk perception: general economic activity
+2025Q1,factor,GEA_ST,0.0,risk perception: general economic activity
+2025Q2,factor,GEA_ST,0.0,risk perception: general economic activity
+2025Q3,factor,GEA_ST,0.0,risk perception: general economic activity
+2025Q4,factor,GEA_ST,0.0,risk perception: general economic activity
+2026Q1,factor,GEA_ST,0.0,risk perception: general economic activity
+2026Q2,factor,GEA_ST,20.0,risk perception: general economic activity
+2026Q3,factor,GEA_ST,0.0,risk perception: general economic activity
+2002Q4,factor,HMP_ST,80.0,risk perception: housing market prospects
+2003Q1,factor,HMP_ST,40.0,risk perception: housing market prospects
+2003Q2,factor,HMP_ST,40.0,risk perception: housing market prospects
+2003Q3,factor,HMP_ST,20.0,risk perception: housing market prospects
+2003Q4,factor,HMP_ST,60.0,risk perception: housing market prospects
+2004Q1,factor,HMP_ST,20.0,risk perception: housing market prospects
+2004Q2,factor,HMP_ST,20.0,risk perception: housing market prospects
+2004Q3,factor,HMP_ST,-20.0,risk perception: housing market prospects
+2004Q4,factor,HMP_ST,0.0,risk perception: housing market prospects
+2005Q1,factor,HMP_ST,0.0,risk perception: housing market prospects
+2005Q2,factor,HMP_ST,0.0,risk perception: housing market prospects
+2005Q3,factor,HMP_ST,0.0,risk perception: housing market prospects
+2005Q4,factor,HMP_ST,20.0,risk perception: housing market prospects
+2006Q1,factor,HMP_ST,0.0,risk perception: housing market prospects
+2006Q2,factor,HMP_ST,0.0,risk perception: housing market prospects
+2006Q3,factor,HMP_ST,20.0,risk perception: housing market prospects
+2006Q4,factor,HMP_ST,20.0,risk perception: housing market prospects
+2007Q1,factor,HMP_ST,40.0,risk perception: housing market prospects
+2007Q2,factor,HMP_ST,40.0,risk perception: housing market prospects
+2007Q3,factor,HMP_ST,60.0,risk perception: housing market prospects
+2007Q4,factor,HMP_ST,60.0,risk perception: housing market prospects
+2008Q1,factor,HMP_ST,80.0,risk perception: housing market prospects
+2008Q2,factor,HMP_ST,80.0,risk perception: housing market prospects
+2008Q3,factor,HMP_ST,100.0,risk perception: housing market prospects
+2008Q4,factor,HMP_ST,100.0,risk perception: housing market prospects
+2009Q1,factor,HMP_ST,100.0,risk perception: housing market prospects
+2009Q2,factor,HMP_ST,100.0,risk perception: housing market prospects
+2009Q3,factor,HMP_ST,60.0,risk perception: housing market prospects
+2009Q4,factor,HMP_ST,80.0,risk perception: housing market prospects
+2010Q1,factor,HMP_ST,60.0,risk perception: housing market prospects
+2010Q2,factor,HMP_ST,60.0,risk perception: housing market prospects
+2010Q3,factor,HMP_ST,60.0,risk perception: housing market prospects
+2010Q4,factor,HMP_ST,80.0,risk perception: housing market prospects
+2011Q1,factor,HMP_ST,100.0,risk perception: housing market prospects
+2011Q2,factor,HMP_ST,100.0,risk perception: housing market prospects
+2011Q3,factor,HMP_ST,100.0,risk perception: housing market prospects
+2011Q4,factor,HMP_ST,100.0,risk perception: housing market prospects
+2012Q1,factor,HMP_ST,80.0,risk perception: housing market prospects
+2012Q2,factor,HMP_ST,80.0,risk perception: housing market prospects
+2012Q3,factor,HMP_ST,100.0,risk perception: housing market prospects
+2012Q4,factor,HMP_ST,80.0,risk perception: housing market prospects
+2013Q1,factor,HMP_ST,60.0,risk perception: housing market prospects
+2013Q2,factor,HMP_ST,60.0,risk perception: housing market prospects
+2013Q3,factor,HMP_ST,0.0,risk perception: housing market prospects
+2013Q4,factor,HMP_ST,0.0,risk perception: housing market prospects
+2014Q1,factor,HMP_ST,0.0,risk perception: housing market prospects
+2014Q2,factor,HMP_ST,-20.0,risk perception: housing market prospects
+2014Q3,factor,HMP_ST,-20.0,risk perception: housing market prospects
+2014Q4,factor,HMP_ST,0.0,risk perception: housing market prospects
+2015Q1,factor,HMP_ST,-20.0,risk perception: housing market prospects
+2015Q2,factor,HMP_ST,-20.0,risk perception: housing market prospects
+2015Q3,factor,HMP_ST,-20.0,risk perception: housing market prospects
+2015Q4,factor,HMP_ST,-40.0,risk perception: housing market prospects
+2016Q1,factor,HMP_ST,0.0,risk perception: housing market prospects
+2016Q2,factor,HMP_ST,-20.0,risk perception: housing market prospects
+2016Q3,factor,HMP_ST,-20.0,risk perception: housing market prospects
+2016Q4,factor,HMP_ST,-20.0,risk perception: housing market prospects
+2017Q1,factor,HMP_ST,-20.0,risk perception: housing market prospects
+2017Q2,factor,HMP_ST,-20.0,risk perception: housing market prospects
+2017Q3,factor,HMP_ST,-20.0,risk perception: housing market prospects
+2017Q4,factor,HMP_ST,-20.0,risk perception: housing market prospects
+2018Q1,factor,HMP_ST,-20.0,risk perception: housing market prospects
+2018Q2,factor,HMP_ST,0.0,risk perception: housing market prospects
+2018Q3,factor,HMP_ST,0.0,risk perception: housing market prospects
+2018Q4,factor,HMP_ST,0.0,risk perception: housing market prospects
+2019Q1,factor,HMP_ST,0.0,risk perception: housing market prospects
+2019Q2,factor,HMP_ST,0.0,risk perception: housing market prospects
+2019Q3,factor,HMP_ST,0.0,risk perception: housing market prospects
+2019Q4,factor,HMP_ST,0.0,risk perception: housing market prospects
+2020Q1,factor,HMP_ST,0.0,risk perception: housing market prospects
+2020Q2,factor,HMP_ST,0.0,risk perception: housing market prospects
+2020Q3,factor,HMP_ST,0.0,risk perception: housing market prospects
+2020Q4,factor,HMP_ST,0.0,risk perception: housing market prospects
+2021Q1,factor,HMP_ST,0.0,risk perception: housing market prospects
+2021Q2,factor,HMP_ST,0.0,risk perception: housing market prospects
+2021Q3,factor,HMP_ST,0.0,risk perception: housing market prospects
+2021Q4,factor,HMP_ST,0.0,risk perception: housing market prospects
+2022Q1,factor,HMP_ST,0.0,risk perception: housing market prospects
+2022Q2,factor,HMP_ST,0.0,risk perception: housing market prospects
+2022Q3,factor,HMP_ST,-20.0,risk perception: housing market prospects
+2022Q4,factor,HMP_ST,0.0,risk perception: housing market prospects
+2023Q1,factor,HMP_ST,0.0,risk perception: housing market prospects
+2023Q2,factor,HMP_ST,0.0,risk perception: housing market prospects
+2023Q3,factor,HMP_ST,0.0,risk perception: housing market prospects
+2023Q4,factor,HMP_ST,0.0,risk perception: housing market prospects
+2024Q1,factor,HMP_ST,0.0,risk perception: housing market prospects
+2024Q2,factor,HMP_ST,0.0,risk perception: housing market prospects
+2024Q3,factor,HMP_ST,0.0,risk perception: housing market prospects
+2024Q4,factor,HMP_ST,0.0,risk perception: housing market prospects
+2025Q1,factor,HMP_ST,0.0,risk perception: housing market prospects
+2025Q2,factor,HMP_ST,0.0,risk perception: housing market prospects
+2025Q3,factor,HMP_ST,0.0,risk perception: housing market prospects
+2025Q4,factor,HMP_ST,20.0,risk perception: housing market prospects
+2026Q1,factor,HMP_ST,20.0,risk perception: housing market prospects
+2026Q2,factor,HMP_ST,20.0,risk perception: housing market prospects
+2026Q3,factor,HMP_ST,20.0,risk perception: housing market prospects
+2015Q1,factor,CWB_ST,-20.0,risk perception: borrower creditworthiness
+2015Q2,factor,CWB_ST,-20.0,risk perception: borrower creditworthiness
+2015Q3,factor,CWB_ST,-20.0,risk perception: borrower creditworthiness
+2015Q4,factor,CWB_ST,-20.0,risk perception: borrower creditworthiness
+2016Q1,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2016Q2,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2016Q3,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2016Q4,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2017Q1,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2017Q2,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2017Q3,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2017Q4,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2018Q1,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2018Q2,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2018Q3,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2018Q4,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2019Q1,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2019Q2,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2019Q3,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2019Q4,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2020Q1,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2020Q2,factor,CWB_ST,40.0,risk perception: borrower creditworthiness
+2020Q3,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2020Q4,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2021Q1,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2021Q2,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2021Q3,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2021Q4,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2022Q1,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2022Q2,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2022Q3,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2022Q4,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2023Q1,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2023Q2,factor,CWB_ST,20.0,risk perception: borrower creditworthiness
+2023Q3,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2023Q4,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2024Q1,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2024Q2,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2024Q3,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2024Q4,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2025Q1,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2025Q2,factor,CWB_ST,-20.0,risk perception: borrower creditworthiness
+2025Q3,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2025Q4,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2026Q1,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2026Q2,factor,CWB_ST,0.0,risk perception: borrower creditworthiness
+2026Q3,factor,CWB_ST,20.0,risk perception: borrower creditworthiness
+2015Q1,factor,RTO_ST,0.0,risk tolerance
+2015Q2,factor,RTO_ST,-20.0,risk tolerance
+2015Q3,factor,RTO_ST,0.0,risk tolerance
+2015Q4,factor,RTO_ST,0.0,risk tolerance
+2016Q1,factor,RTO_ST,0.0,risk tolerance
+2016Q2,factor,RTO_ST,0.0,risk tolerance
+2016Q3,factor,RTO_ST,0.0,risk tolerance
+2016Q4,factor,RTO_ST,0.0,risk tolerance
+2017Q1,factor,RTO_ST,0.0,risk tolerance
+2017Q2,factor,RTO_ST,0.0,risk tolerance
+2017Q3,factor,RTO_ST,0.0,risk tolerance
+2017Q4,factor,RTO_ST,0.0,risk tolerance
+2018Q1,factor,RTO_ST,0.0,risk tolerance
+2018Q2,factor,RTO_ST,0.0,risk tolerance
+2018Q3,factor,RTO_ST,0.0,risk tolerance
+2018Q4,factor,RTO_ST,0.0,risk tolerance
+2019Q1,factor,RTO_ST,0.0,risk tolerance
+2019Q2,factor,RTO_ST,0.0,risk tolerance
+2019Q3,factor,RTO_ST,0.0,risk tolerance
+2019Q4,factor,RTO_ST,20.0,risk tolerance
+2020Q1,factor,RTO_ST,20.0,risk tolerance
+2020Q2,factor,RTO_ST,60.0,risk tolerance
+2020Q3,factor,RTO_ST,20.0,risk tolerance
+2020Q4,factor,RTO_ST,0.0,risk tolerance
+2021Q1,factor,RTO_ST,20.0,risk tolerance
+2021Q2,factor,RTO_ST,0.0,risk tolerance
+2021Q3,factor,RTO_ST,0.0,risk tolerance
+2021Q4,factor,RTO_ST,0.0,risk tolerance
+2022Q1,factor,RTO_ST,0.0,risk tolerance
+2022Q2,factor,RTO_ST,0.0,risk tolerance
+2022Q3,factor,RTO_ST,0.0,risk tolerance
+2022Q4,factor,RTO_ST,0.0,risk tolerance
+2023Q1,factor,RTO_ST,0.0,risk tolerance
+2023Q2,factor,RTO_ST,0.0,risk tolerance
+2023Q3,factor,RTO_ST,0.0,risk tolerance
+2023Q4,factor,RTO_ST,0.0,risk tolerance
+2024Q1,factor,RTO_ST,0.0,risk tolerance
+2024Q2,factor,RTO_ST,0.0,risk tolerance
+2024Q3,factor,RTO_ST,0.0,risk tolerance
+2024Q4,factor,RTO_ST,0.0,risk tolerance
+2025Q1,factor,RTO_ST,0.0,risk tolerance
+2025Q2,factor,RTO_ST,0.0,risk tolerance
+2025Q3,factor,RTO_ST,0.0,risk tolerance
+2025Q4,factor,RTO_ST,0.0,risk tolerance
+2026Q1,factor,RTO_ST,0.0,risk tolerance
+2026Q2,factor,RTO_ST,0.0,risk tolerance
+2026Q3,factor,RTO_ST,20.0,risk tolerance

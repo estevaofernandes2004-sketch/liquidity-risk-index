@@ -1,0 +1,771 @@
+period,ine_region,transactions
+2026Q2,Portugal,40142
+2026Q2,Continente,38849
+2026Q2,Norte,12130
+2026Q2,Centro,6535
+2026Q2,Oeste e Vale do Tejo,3626
+2026Q2,Grande Lisboa,7581
+2026Q2,Península de Setúbal,4009
+2026Q2,Alentejo,2144
+2026Q2,Algarve,2824
+2026Q2,Região Autónoma dos Açores,621
+2026Q2,Região Autónoma da Madeira,672
+2026Q1,Portugal,37745
+2026Q1,Continente,36505
+2026Q1,Norte,11378
+2026Q1,Centro,5974
+2026Q1,Oeste e Vale do Tejo,3513
+2026Q1,Grande Lisboa,7193
+2026Q1,Península de Setúbal,3769
+2026Q1,Alentejo,1975
+2026Q1,Algarve,2703
+2026Q1,Região Autónoma dos Açores,575
+2026Q1,Região Autónoma da Madeira,665
+2025Q4,Portugal,43084
+2025Q4,Continente,41564
+2025Q4,Norte,12885
+2025Q4,Centro,6982
+2025Q4,Oeste e Vale do Tejo,4180
+2025Q4,Grande Lisboa,7796
+2025Q4,Península de Setúbal,4167
+2025Q4,Alentejo,2302
+2025Q4,Algarve,3252
+2025Q4,Região Autónoma dos Açores,655
+2025Q4,Região Autónoma da Madeira,865
+2025Q3,Portugal,42481
+2025Q3,Continente,41032
+2025Q3,Norte,12542
+2025Q3,Centro,7152
+2025Q3,Oeste e Vale do Tejo,4073
+2025Q3,Grande Lisboa,7759
+2025Q3,Península de Setúbal,4190
+2025Q3,Alentejo,2333
+2025Q3,Algarve,2983
+2025Q3,Região Autónoma dos Açores,697
+2025Q3,Região Autónoma da Madeira,752
+2025Q2,Portugal,42889
+2025Q2,Continente,41433
+2025Q2,Norte,12955
+2025Q2,Centro,6832
+2025Q2,Oeste e Vale do Tejo,3977
+2025Q2,Grande Lisboa,8189
+2025Q2,Península de Setúbal,4096
+2025Q2,Alentejo,2162
+2025Q2,Algarve,3222
+2025Q2,Região Autónoma dos Açores,664
+2025Q2,Região Autónoma da Madeira,792
+2025Q1,Portugal,41358
+2025Q1,Continente,39815
+2025Q1,Norte,12285
+2025Q1,Centro,6501
+2025Q1,Oeste e Vale do Tejo,3885
+2025Q1,Grande Lisboa,8018
+2025Q1,Península de Setúbal,4035
+2025Q1,Alentejo,2064
+2025Q1,Algarve,3027
+2025Q1,Região Autónoma dos Açores,649
+2025Q1,Região Autónoma da Madeira,894
+2024Q4,Portugal,45214
+2024Q4,Continente,43028
+2024Q4,Norte,13027
+2024Q4,Centro,7092
+2024Q4,Oeste e Vale do Tejo,4109
+2024Q4,Grande Lisboa,8848
+2024Q4,Península de Setúbal,4358
+2024Q4,Alentejo,2338
+2024Q4,Algarve,3256
+2024Q4,Região Autónoma dos Açores,875
+2024Q4,Região Autónoma da Madeira,1311
+2024Q3,Portugal,40909
+2024Q3,Continente,39237
+2024Q3,Norte,12407
+2024Q3,Centro,6497
+2024Q3,Oeste e Vale do Tejo,3712
+2024Q3,Grande Lisboa,7949
+2024Q3,Península de Setúbal,3938
+2024Q3,Alentejo,1947
+2024Q3,Algarve,2787
+2024Q3,Região Autónoma dos Açores,695
+2024Q3,Região Autónoma da Madeira,977
+2024Q2,Portugal,37125
+2024Q2,Continente,35690
+2024Q2,Norte,10995
+2024Q2,Centro,5885
+2024Q2,Oeste e Vale do Tejo,3475
+2024Q2,Grande Lisboa,7031
+2024Q2,Península de Setúbal,3523
+2024Q2,Alentejo,1945
+2024Q2,Algarve,2836
+2024Q2,Região Autónoma dos Açores,599
+2024Q2,Região Autónoma da Madeira,836
+2024Q1,Portugal,33077
+2024Q1,Continente,31790
+2024Q1,Norte,9932
+2024Q1,Centro,5376
+2024Q1,Oeste e Vale do Tejo,3088
+2024Q1,Grande Lisboa,6334
+2024Q1,Península de Setúbal,3125
+2024Q1,Alentejo,1630
+2024Q1,Algarve,2305
+2024Q1,Região Autónoma dos Açores,591
+2024Q1,Região Autónoma da Madeira,696
+2023Q4,Portugal,34126
+2023Q4,Continente,32761
+2023Q4,Norte,9849
+2023Q4,Centro,5447
+2023Q4,Oeste e Vale do Tejo,3188
+2023Q4,Grande Lisboa,6615
+2023Q4,Península de Setúbal,3206
+2023Q4,Alentejo,1723
+2023Q4,Algarve,2733
+2023Q4,Região Autónoma dos Açores,636
+2023Q4,Região Autónoma da Madeira,729
+2023Q3,Portugal,34256
+2023Q3,Continente,32762
+2023Q3,Norte,10314
+2023Q3,Centro,5525
+2023Q3,Oeste e Vale do Tejo,3178
+2023Q3,Grande Lisboa,6213
+2023Q3,Península de Setúbal,3101
+2023Q3,Alentejo,1788
+2023Q3,Algarve,2643
+2023Q3,Região Autónoma dos Açores,617
+2023Q3,Região Autónoma da Madeira,877
+2023Q2,Portugal,33624
+2023Q2,Continente,32296
+2023Q2,Norte,9628
+2023Q2,Centro,5168
+2023Q2,Oeste e Vale do Tejo,3160
+2023Q2,Grande Lisboa,6354
+2023Q2,Península de Setúbal,3342
+2023Q2,Alentejo,1698
+2023Q2,Algarve,2946
+2023Q2,Região Autónoma dos Açores,533
+2023Q2,Região Autónoma da Madeira,795
+2023Q1,Portugal,34493
+2023Q1,Continente,32996
+2023Q1,Norte,9924
+2023Q1,Centro,5266
+2023Q1,Oeste e Vale do Tejo,3208
+2023Q1,Grande Lisboa,6672
+2023Q1,Península de Setúbal,3089
+2023Q1,Alentejo,1757
+2023Q1,Algarve,3080
+2023Q1,Região Autónoma dos Açores,599
+2023Q1,Região Autónoma da Madeira,898
+2022Q4,Portugal,38526
+2022Q4,Continente,36909
+2022Q4,Norte,10970
+2022Q4,Centro,5958
+2022Q4,Oeste e Vale do Tejo,3758
+2022Q4,Grande Lisboa,7185
+2022Q4,Península de Setúbal,3772
+2022Q4,Alentejo,2104
+2022Q4,Algarve,3162
+2022Q4,Região Autónoma dos Açores,779
+2022Q4,Região Autónoma da Madeira,838
+2022Q3,Portugal,42223
+2022Q3,Continente,40300
+2022Q3,Norte,11995
+2022Q3,Centro,6186
+2022Q3,Oeste e Vale do Tejo,3883
+2022Q3,Grande Lisboa,8204
+2022Q3,Península de Setúbal,4257
+2022Q3,Alentejo,2109
+2022Q3,Algarve,3666
+2022Q3,Região Autónoma dos Açores,743
+2022Q3,Região Autónoma da Madeira,1180
+2022Q2,Portugal,43607
+2022Q2,Continente,41805
+2022Q2,Norte,11967
+2022Q2,Centro,6162
+2022Q2,Oeste e Vale do Tejo,4009
+2022Q2,Grande Lisboa,8746
+2022Q2,Península de Setúbal,4590
+2022Q2,Alentejo,2165
+2022Q2,Algarve,4166
+2022Q2,Região Autónoma dos Açores,702
+2022Q2,Região Autónoma da Madeira,1100
+2022Q1,Portugal,43544
+2022Q1,Continente,41798
+2022Q1,Norte,12371
+2022Q1,Centro,5976
+2022Q1,Oeste e Vale do Tejo,3759
+2022Q1,Grande Lisboa,9046
+2022Q1,Península de Setúbal,4418
+2022Q1,Alentejo,2099
+2022Q1,Algarve,4129
+2022Q1,Região Autónoma dos Açores,722
+2022Q1,Região Autónoma da Madeira,1024
+2021Q4,Portugal,45885
+2021Q4,Continente,44102
+2021Q4,Norte,13158
+2021Q4,Centro,6375
+2021Q4,Oeste e Vale do Tejo,4028
+2021Q4,Grande Lisboa,9288
+2021Q4,Península de Setúbal,4664
+2021Q4,Alentejo,2276
+2021Q4,Algarve,4313
+2021Q4,Região Autónoma dos Açores,803
+2021Q4,Região Autónoma da Madeira,980
+2021Q3,Portugal,43447
+2021Q3,Continente,41844
+2021Q3,Norte,12527
+2021Q3,Centro,6003
+2021Q3,Oeste e Vale do Tejo,3985
+2021Q3,Grande Lisboa,8518
+2021Q3,Península de Setúbal,4555
+2021Q3,Alentejo,2216
+2021Q3,Algarve,4040
+2021Q3,Região Autónoma dos Açores,726
+2021Q3,Região Autónoma da Madeira,877
+2021Q2,Portugal,41736
+2021Q2,Continente,40092
+2021Q2,Norte,11887
+2021Q2,Centro,5761
+2021Q2,Oeste e Vale do Tejo,3968
+2021Q2,Grande Lisboa,8360
+2021Q2,Península de Setúbal,4611
+2021Q2,Alentejo,2052
+2021Q2,Algarve,3453
+2021Q2,Região Autónoma dos Açores,684
+2021Q2,Região Autónoma da Madeira,960
+2021Q1,Portugal,34614
+2021Q1,Continente,33350
+2021Q1,Norte,10127
+2021Q1,Centro,4707
+2021Q1,Oeste e Vale do Tejo,3143
+2021Q1,Grande Lisboa,7201
+2021Q1,Península de Setúbal,3817
+2021Q1,Alentejo,1598
+2021Q1,Algarve,2757
+2021Q1,Região Autónoma dos Açores,510
+2021Q1,Região Autónoma da Madeira,754
+2020Q4,Portugal,39139
+2020Q4,Continente,37748
+2020Q4,Norte,11313
+2020Q4,Centro,5600
+2020Q4,Oeste e Vale do Tejo,3699
+2020Q4,Grande Lisboa,7572
+2020Q4,Península de Setúbal,4370
+2020Q4,Alentejo,2017
+2020Q4,Algarve,3177
+2020Q4,Região Autónoma dos Açores,607
+2020Q4,Região Autónoma da Madeira,784
+2020Q3,Portugal,35596
+2020Q3,Continente,34315
+2020Q3,Norte,10669
+2020Q3,Centro,5374
+2020Q3,Oeste e Vale do Tejo,3208
+2020Q3,Grande Lisboa,6832
+2020Q3,Península de Setúbal,3695
+2020Q3,Alentejo,1730
+2020Q3,Algarve,2807
+2020Q3,Região Autónoma dos Açores,555
+2020Q3,Região Autónoma da Madeira,726
+2020Q2,Portugal,26379
+2020Q2,Continente,25500
+2020Q2,Norte,7784
+2020Q2,Centro,3620
+2020Q2,Oeste e Vale do Tejo,2246
+2020Q2,Grande Lisboa,5713
+2020Q2,Península de Setúbal,2917
+2020Q2,Alentejo,1252
+2020Q2,Algarve,1968
+2020Q2,Região Autónoma dos Açores,435
+2020Q2,Região Autónoma da Madeira,444
+2020Q1,Portugal,36399
+2020Q1,Continente,34979
+2020Q1,Norte,10347
+2020Q1,Centro,4577
+2020Q1,Oeste e Vale do Tejo,2965
+2020Q1,Grande Lisboa,8344
+2020Q1,Península de Setúbal,3943
+2020Q1,Alentejo,1481
+2020Q1,Algarve,3322
+2020Q1,Região Autónoma dos Açores,668
+2020Q1,Região Autónoma da Madeira,752
+2019Q4,Portugal,41676
+2019Q4,Continente,40286
+2019Q4,Norte,11849
+2019Q4,Centro,5711
+2019Q4,Oeste e Vale do Tejo,3453
+2019Q4,Grande Lisboa,9016
+2019Q4,Península de Setúbal,4658
+2019Q4,Alentejo,1792
+2019Q4,Algarve,3807
+2019Q4,Região Autónoma dos Açores,616
+2019Q4,Região Autónoma da Madeira,774
+2019Q3,Portugal,39554
+2019Q3,Continente,38118
+2019Q3,Norte,11433
+2019Q3,Centro,5359
+2019Q3,Oeste e Vale do Tejo,3406
+2019Q3,Grande Lisboa,8617
+2019Q3,Península de Setúbal,4202
+2019Q3,Alentejo,1827
+2019Q3,Algarve,3274
+2019Q3,Região Autónoma dos Açores,709
+2019Q3,Região Autónoma da Madeira,727
+2019Q2,Portugal,36681
+2019Q2,Continente,35480
+2019Q2,Norte,10413
+2019Q2,Centro,4713
+2019Q2,Oeste e Vale do Tejo,2941
+2019Q2,Grande Lisboa,8280
+2019Q2,Península de Setúbal,4139
+2019Q2,Alentejo,1533
+2019Q2,Algarve,3461
+2019Q2,Região Autónoma dos Açores,587
+2019Q2,Região Autónoma da Madeira,614
+2019Q1,Portugal,36954
+2019Q1,Continente,35695
+2019Q1,Norte,10487
+2019Q1,Centro,4727
+2019Q1,Oeste e Vale do Tejo,2919
+2019Q1,Grande Lisboa,8482
+2019Q1,Península de Setúbal,4149
+2019Q1,Alentejo,1493
+2019Q1,Algarve,3438
+2019Q1,Região Autónoma dos Açores,575
+2019Q1,Região Autónoma da Madeira,684
+2018Q4,Portugal,39066
+2018Q4,Continente,37696
+2018Q4,Norte,11798
+2018Q4,Centro,5137
+2018Q4,Oeste e Vale do Tejo,3120
+2018Q4,Grande Lisboa,8242
+2018Q4,Península de Setúbal,4275
+2018Q4,Alentejo,1754
+2018Q4,Algarve,3371
+2018Q4,Região Autónoma dos Açores,661
+2018Q4,Região Autónoma da Madeira,709
+2018Q3,Portugal,38964
+2018Q3,Continente,37676
+2018Q3,Norte,11574
+2018Q3,Centro,4996
+2018Q3,Oeste e Vale do Tejo,2853
+2018Q3,Grande Lisboa,8766
+2018Q3,Península de Setúbal,4547
+2018Q3,Alentejo,1631
+2018Q3,Algarve,3309
+2018Q3,Região Autónoma dos Açores,567
+2018Q3,Região Autónoma da Madeira,722
+2018Q2,Portugal,38730
+2018Q2,Continente,37557
+2018Q2,Norte,11308
+2018Q2,Centro,4773
+2018Q2,Oeste e Vale do Tejo,2829
+2018Q2,Grande Lisboa,9335
+2018Q2,Península de Setúbal,3947
+2018Q2,Alentejo,1594
+2018Q2,Algarve,3771
+2018Q2,Região Autónoma dos Açores,573
+2018Q2,Região Autónoma da Madeira,600
+2018Q1,Portugal,34449
+2018Q1,Continente,33345
+2018Q1,Norte,9982
+2018Q1,Centro,4022
+2018Q1,Oeste e Vale do Tejo,2567
+2018Q1,Grande Lisboa,8467
+2018Q1,Península de Setúbal,3401
+2018Q1,Alentejo,1316
+2018Q1,Algarve,3591
+2018Q1,Região Autónoma dos Açores,482
+2018Q1,Região Autónoma da Madeira,623
+2017Q4,Portugal,35940
+2017Q4,Continente,34717
+2017Q4,Norte,10295
+2017Q4,Centro,4518
+2017Q4,Oeste e Vale do Tejo,2616
+2017Q4,Grande Lisboa,8440
+2017Q4,Península de Setúbal,3684
+2017Q4,Alentejo,1451
+2017Q4,Algarve,3712
+2017Q4,Região Autónoma dos Açores,567
+2017Q4,Região Autónoma da Madeira,656
+2017Q3,Portugal,32722
+2017Q3,Continente,31560
+2017Q3,Norte,9788
+2017Q3,Centro,4191
+2017Q3,Oeste e Vale do Tejo,2363
+2017Q3,Grande Lisboa,7655
+2017Q3,Península de Setúbal,3116
+2017Q3,Alentejo,1317
+2017Q3,Algarve,3130
+2017Q3,Região Autónoma dos Açores,489
+2017Q3,Região Autónoma da Madeira,673
+2017Q2,Portugal,31197
+2017Q2,Continente,30202
+2017Q2,Norte,8997
+2017Q2,Centro,3761
+2017Q2,Oeste e Vale do Tejo,2117
+2017Q2,Grande Lisboa,7840
+2017Q2,Península de Setúbal,2910
+2017Q2,Alentejo,1212
+2017Q2,Algarve,3366
+2017Q2,Região Autónoma dos Açores,439
+2017Q2,Região Autónoma da Madeira,556
+2017Q1,Portugal,29975
+2017Q1,Continente,28842
+2017Q1,Norte,8716
+2017Q1,Centro,3662
+2017Q1,Oeste e Vale do Tejo,2187
+2017Q1,Grande Lisboa,7424
+2017Q1,Península de Setúbal,2665
+2017Q1,Alentejo,1116
+2017Q1,Algarve,3071
+2017Q1,Região Autónoma dos Açores,517
+2017Q1,Região Autónoma da Madeira,616
+2016Q4,Portugal,28999
+2016Q4,Continente,28001
+2016Q4,Norte,8333
+2016Q4,Centro,3588
+2016Q4,Oeste e Vale do Tejo,2003
+2016Q4,Grande Lisboa,7088
+2016Q4,Península de Setúbal,2569
+2016Q4,Alentejo,1199
+2016Q4,Algarve,3221
+2016Q4,Região Autónoma dos Açores,451
+2016Q4,Região Autónoma da Madeira,547
+2016Q3,Portugal,26675
+2016Q3,Continente,25716
+2016Q3,Norte,7952
+2016Q3,Centro,3407
+2016Q3,Oeste e Vale do Tejo,1854
+2016Q3,Grande Lisboa,6535
+2016Q3,Península de Setúbal,2270
+2016Q3,Alentejo,1032
+2016Q3,Algarve,2666
+2016Q3,Região Autónoma dos Açores,461
+2016Q3,Região Autónoma da Madeira,499
+2016Q2,Portugal,26890
+2016Q2,Continente,25997
+2016Q2,Norte,7580
+2016Q2,Centro,3227
+2016Q2,Oeste e Vale do Tejo,1932
+2016Q2,Grande Lisboa,6818
+2016Q2,Península de Setúbal,2365
+2016Q2,Alentejo,1098
+2016Q2,Algarve,2976
+2016Q2,Região Autónoma dos Açores,403
+2016Q2,Região Autónoma da Madeira,489
+2016Q1,Portugal,24926
+2016Q1,Continente,24040
+2016Q1,Norte,7328
+2016Q1,Centro,2983
+2016Q1,Oeste e Vale do Tejo,1698
+2016Q1,Grande Lisboa,6205
+2016Q1,Península de Setúbal,2327
+2016Q1,Alentejo,917
+2016Q1,Algarve,2581
+2016Q1,Região Autónoma dos Açores,364
+2016Q1,Região Autónoma da Madeira,523
+2015Q4,Portugal,25205
+2015Q4,Continente,24304
+2015Q4,Norte,7351
+2015Q4,Centro,3165
+2015Q4,Oeste e Vale do Tejo,1937
+2015Q4,Grande Lisboa,5875
+2015Q4,Península de Setúbal,2276
+2015Q4,Alentejo,951
+2015Q4,Algarve,2749
+2015Q4,Região Autónoma dos Açores,423
+2015Q4,Região Autónoma da Madeira,478
+2015Q3,Portugal,22928
+2015Q3,Continente,22155
+2015Q3,Norte,6678
+2015Q3,Centro,2940
+2015Q3,Oeste e Vale do Tejo,1644
+2015Q3,Grande Lisboa,5495
+2015Q3,Península de Setúbal,1906
+2015Q3,Alentejo,898
+2015Q3,Algarve,2594
+2015Q3,Região Autónoma dos Açores,353
+2015Q3,Região Autónoma da Madeira,420
+2015Q2,Portugal,20614
+2015Q2,Continente,19956
+2015Q2,Norte,5995
+2015Q2,Centro,2603
+2015Q2,Oeste e Vale do Tejo,1528
+2015Q2,Grande Lisboa,4948
+2015Q2,Península de Setúbal,1762
+2015Q2,Alentejo,789
+2015Q2,Algarve,2332
+2015Q2,Região Autónoma dos Açores,273
+2015Q2,Região Autónoma da Madeira,384
+2015Q1,Portugal,21762
+2015Q1,Continente,20858
+2015Q1,Norte,6307
+2015Q1,Centro,2766
+2015Q1,Oeste e Vale do Tejo,1641
+2015Q1,Grande Lisboa,4934
+2015Q1,Península de Setúbal,1781
+2015Q1,Alentejo,791
+2015Q1,Algarve,2637
+2015Q1,Região Autónoma dos Açores,268
+2015Q1,Região Autónoma da Madeira,636
+2014Q4,Portugal,21015
+2014Q4,Continente,20201
+2014Q4,Norte,6283
+2014Q4,Centro,2847
+2014Q4,Oeste e Vale do Tejo,1548
+2014Q4,Grande Lisboa,4881
+2014Q4,Península de Setúbal,1617
+2014Q4,Alentejo,857
+2014Q4,Algarve,2167
+2014Q4,Região Autónoma dos Açores,429
+2014Q4,Região Autónoma da Madeira,385
+2014Q3,Portugal,16970
+2014Q3,Continente,16379
+2014Q3,Norte,5029
+2014Q3,Centro,2328
+2014Q3,Oeste e Vale do Tejo,1274
+2014Q3,Grande Lisboa,3993
+2014Q3,Península de Setúbal,1210
+2014Q3,Alentejo,637
+2014Q3,Algarve,1907
+2014Q3,Região Autónoma dos Açores,261
+2014Q3,Região Autónoma da Madeira,329
+2014Q2,Portugal,16441
+2014Q2,Continente,15880
+2014Q2,Norte,4635
+2014Q2,Centro,2126
+2014Q2,Oeste e Vale do Tejo,1306
+2014Q2,Grande Lisboa,3857
+2014Q2,Península de Setúbal,1420
+2014Q2,Alentejo,628
+2014Q2,Algarve,1908
+2014Q2,Região Autónoma dos Açores,236
+2014Q2,Região Autónoma da Madeira,324
+2014Q1,Portugal,15413
+2014Q1,Continente,14818
+2014Q1,Norte,4488
+2014Q1,Centro,1856
+2014Q1,Oeste e Vale do Tejo,1103
+2014Q1,Grande Lisboa,3754
+2014Q1,Península de Setúbal,1275
+2014Q1,Alentejo,636
+2014Q1,Algarve,1706
+2014Q1,Região Autónoma dos Açores,253
+2014Q1,Região Autónoma da Madeira,342
+2013Q4,Portugal,20235
+2013Q4,Continente,19487
+2013Q4,Norte,5710
+2013Q4,Centro,2632
+2013Q4,Oeste e Vale do Tejo,1647
+2013Q4,Grande Lisboa,4463
+2013Q4,Península de Setúbal,1800
+2013Q4,Alentejo,792
+2013Q4,Algarve,2443
+2013Q4,Região Autónoma dos Açores,344
+2013Q4,Região Autónoma da Madeira,404
+2013Q3,Portugal,16646
+2013Q3,Continente,16026
+2013Q3,Norte,4981
+2013Q3,Centro,2282
+2013Q3,Oeste e Vale do Tejo,1269
+2013Q3,Grande Lisboa,3588
+2013Q3,Península de Setúbal,1411
+2013Q3,Alentejo,605
+2013Q3,Algarve,1890
+2013Q3,Região Autónoma dos Açores,284
+2013Q3,Região Autónoma da Madeira,337
+2013Q2,Portugal,16010
+2013Q2,Continente,15470
+2013Q2,Norte,4830
+2013Q2,Centro,2194
+2013Q2,Oeste e Vale do Tejo,1262
+2013Q2,Grande Lisboa,3572
+2013Q2,Península de Setúbal,1399
+2013Q2,Alentejo,653
+2013Q2,Algarve,1560
+2013Q2,Região Autónoma dos Açores,204
+2013Q2,Região Autónoma da Madeira,336
+2013Q1,Portugal,13167
+2013Q1,Continente,12586
+2013Q1,Norte,4102
+2013Q1,Centro,1955
+2013Q1,Oeste e Vale do Tejo,988
+2013Q1,Grande Lisboa,2663
+2013Q1,Península de Setúbal,1149
+2013Q1,Alentejo,519
+2013Q1,Algarve,1209
+2013Q1,Região Autónoma dos Açores,205
+2013Q1,Região Autónoma da Madeira,376
+2012Q4,Portugal,16489
+2012Q4,Continente,15614
+2012Q4,Norte,4972
+2012Q4,Centro,2326
+2012Q4,Oeste e Vale do Tejo,1386
+2012Q4,Grande Lisboa,3252
+2012Q4,Península de Setúbal,1439
+2012Q4,Alentejo,663
+2012Q4,Algarve,1576
+2012Q4,Região Autónoma dos Açores,374
+2012Q4,Região Autónoma da Madeira,501
+2012Q3,Portugal,15047
+2012Q3,Continente,14442
+2012Q3,Norte,4971
+2012Q3,Centro,2326
+2012Q3,Oeste e Vale do Tejo,1181
+2012Q3,Grande Lisboa,2741
+2012Q3,Península de Setúbal,1199
+2012Q3,Alentejo,606
+2012Q3,Algarve,1420
+2012Q3,Região Autónoma dos Açores,207
+2012Q3,Região Autónoma da Madeira,398
+2012Q2,Portugal,15867
+2012Q2,Continente,15341
+2012Q2,Norte,5118
+2012Q2,Centro,2078
+2012Q2,Oeste e Vale do Tejo,1310
+2012Q2,Grande Lisboa,3209
+2012Q2,Península de Setúbal,1330
+2012Q2,Alentejo,695
+2012Q2,Algarve,1602
+2012Q2,Região Autónoma dos Açores,182
+2012Q2,Região Autónoma da Madeira,344
+2012Q1,Portugal,15182
+2012Q1,Continente,14518
+2012Q1,Norte,4946
+2012Q1,Centro,2091
+2012Q1,Oeste e Vale do Tejo,1257
+2012Q1,Grande Lisboa,2993
+2012Q1,Península de Setúbal,1217
+2012Q1,Alentejo,556
+2012Q1,Algarve,1457
+2012Q1,Região Autónoma dos Açores,250
+2012Q1,Região Autónoma da Madeira,413
+2011Q4,Portugal,18968
+2011Q4,Continente,18131
+2011Q4,Norte,6218
+2011Q4,Centro,2680
+2011Q4,Oeste e Vale do Tejo,1388
+2011Q4,Grande Lisboa,3586
+2011Q4,Península de Setúbal,1480
+2011Q4,Alentejo,833
+2011Q4,Algarve,1945
+2011Q4,Região Autónoma dos Açores,311
+2011Q4,Região Autónoma da Madeira,525
+2011Q3,Portugal,17534
+2011Q3,Continente,16816
+2011Q3,Norte,5860
+2011Q3,Centro,2532
+2011Q3,Oeste e Vale do Tejo,1438
+2011Q3,Grande Lisboa,3313
+2011Q3,Península de Setúbal,1371
+2011Q3,Alentejo,758
+2011Q3,Algarve,1544
+2011Q3,Região Autónoma dos Açores,294
+2011Q3,Região Autónoma da Madeira,423
+2011Q2,Portugal,19606
+2011Q2,Continente,18881
+2011Q2,Norte,5913
+2011Q2,Centro,2784
+2011Q2,Oeste e Vale do Tejo,1574
+2011Q2,Grande Lisboa,4492
+2011Q2,Península de Setúbal,1705
+2011Q2,Alentejo,769
+2011Q2,Algarve,1644
+2011Q2,Região Autónoma dos Açores,306
+2011Q2,Região Autónoma da Madeira,419
+2011Q1,Portugal,20820
+2011Q1,Continente,19763
+2011Q1,Norte,6250
+2011Q1,Centro,2837
+2011Q1,Oeste e Vale do Tejo,1530
+2011Q1,Grande Lisboa,4649
+2011Q1,Península de Setúbal,1785
+2011Q1,Alentejo,861
+2011Q1,Algarve,1851
+2011Q1,Região Autónoma dos Açores,507
+2011Q1,Região Autónoma da Madeira,550
+2010Q4,Portugal,25965
+2010Q4,Continente,24696
+2010Q4,Norte,7925
+2010Q4,Centro,3291
+2010Q4,Oeste e Vale do Tejo,2005
+2010Q4,Grande Lisboa,5867
+2010Q4,Península de Setúbal,2290
+2010Q4,Alentejo,1131
+2010Q4,Algarve,2187
+2010Q4,Região Autónoma dos Açores,692
+2010Q4,Região Autónoma da Madeira,578
+2010Q3,Portugal,25895
+2010Q3,Continente,24898
+2010Q3,Norte,7711
+2010Q3,Centro,3559
+2010Q3,Oeste e Vale do Tejo,2058
+2010Q3,Grande Lisboa,5839
+2010Q3,Península de Setúbal,2407
+2010Q3,Alentejo,1160
+2010Q3,Algarve,2163
+2010Q3,Região Autónoma dos Açores,432
+2010Q3,Região Autónoma da Madeira,565
+2010Q2,Portugal,27914
+2010Q2,Continente,26876
+2010Q2,Norte,8238
+2010Q2,Centro,3500
+2010Q2,Oeste e Vale do Tejo,2300
+2010Q2,Grande Lisboa,6748
+2010Q2,Península de Setúbal,2734
+2010Q2,Alentejo,1191
+2010Q2,Algarve,2164
+2010Q2,Região Autónoma dos Açores,461
+2010Q2,Região Autónoma da Madeira,577
+2010Q1,Portugal,27213
+2010Q1,Continente,26301
+2010Q1,Norte,8072
+2010Q1,Centro,3540
+2010Q1,Oeste e Vale do Tejo,2143
+2010Q1,Grande Lisboa,6533
+2010Q1,Península de Setúbal,2638
+2010Q1,Alentejo,1079
+2010Q1,Algarve,2296
+2010Q1,Região Autónoma dos Açores,406
+2010Q1,Região Autónoma da Madeira,505
+2009Q4,Portugal,27567
+2009Q4,Continente,26251
+2009Q4,Norte,8194
+2009Q4,Centro,3422
+2009Q4,Oeste e Vale do Tejo,2223
+2009Q4,Grande Lisboa,6192
+2009Q4,Península de Setúbal,2629
+2009Q4,Alentejo,1298
+2009Q4,Algarve,2293
+2009Q4,Região Autónoma dos Açores,661
+2009Q4,Região Autónoma da Madeira,655
+2009Q3,Portugal,27077
+2009Q3,Continente,25988
+2009Q3,Norte,7994
+2009Q3,Centro,3468
+2009Q3,Oeste e Vale do Tejo,2358
+2009Q3,Grande Lisboa,6061
+2009Q3,Península de Setúbal,2681
+2009Q3,Alentejo,1216
+2009Q3,Algarve,2210
+2009Q3,Região Autónoma dos Açores,463
+2009Q3,Região Autónoma da Madeira,626
+2009Q2,Portugal,24229
+2009Q2,Continente,23270
+2009Q2,Norte,7085
+2009Q2,Centro,3035
+2009Q2,Oeste e Vale do Tejo,2099
+2009Q2,Grande Lisboa,5264
+2009Q2,Península de Setúbal,2308
+2009Q2,Alentejo,1121
+2009Q2,Algarve,2359
+2009Q2,Região Autónoma dos Açores,388
+2009Q2,Região Autónoma da Madeira,571
+2009Q1,Portugal,21219
+2009Q1,Continente,20428
+2009Q1,Norte,6262
+2009Q1,Centro,2721
+2009Q1,Oeste e Vale do Tejo,1755
+2009Q1,Grande Lisboa,4665
+2009Q1,Península de Setúbal,2038
+2009Q1,Alentejo,953
+2009Q1,Algarve,2033
+2009Q1,Região Autónoma dos Açores,393
+2009Q1,Região Autónoma da Madeira,398

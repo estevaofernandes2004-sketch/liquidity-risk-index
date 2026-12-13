@@ -1,0 +1,5 @@
+version,shared rows,judged rounds run,ridge vs A,ridge vs ref,ridge passes vs A,ridge passes vs ref,gb vs A,gb vs ref,gb passes vs A,gb passes vs ref
+main,83,4,-0.7147683755078376,-0.8587211694674555,False,False,0.017000550217658894,-0.11180832602995605,False,False
+chg_foreign_investment only (forecast without knowing the future),88,4,-0.622350196882542,-0.7585445931391288,False,False,0.012304147547456457,-0.11712012919757364,False,False
+chg_foreign_investment one quarter earlier (publication lag),83,4,-0.7190040363713912,-0.863312409092714,False,False,0.03668917756493051,-0.08953976848636369,False,False
+ridge alpha = 10 (Model A also at alpha = 10),83,4,-0.5160676332427641,-0.520914799074297,False,False,0.017000550217658783,-0.11180832602995605,False,False

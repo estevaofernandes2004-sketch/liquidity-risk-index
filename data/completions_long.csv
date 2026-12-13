@@ -1,0 +1,771 @@
+period,ine_region,completions
+2026Q2,Portugal,7437
+2026Q1,Portugal,6931
+2025Q4,Portugal,7112
+2025Q3,Portugal,6488
+2025Q2,Portugal,6664
+2025Q1,Portugal,7037
+2024Q4,Portugal,6178
+2024Q3,Portugal,5994
+2024Q2,Portugal,6825
+2024Q1,Portugal,5669
+2023Q4,Portugal,5060
+2023Q3,Portugal,5636
+2023Q2,Portugal,5711
+2023Q1,Portugal,5873
+2022Q4,Portugal,5483
+2022Q3,Portugal,5020
+2022Q2,Portugal,5176
+2022Q1,Portugal,5368
+2021Q4,Portugal,5180
+2021Q3,Portugal,5397
+2021Q2,Portugal,4509
+2021Q1,Portugal,4840
+2020Q4,Portugal,4450
+2020Q3,Portugal,4281
+2020Q2,Portugal,4344
+2020Q1,Portugal,3848
+2019Q4,Portugal,3476
+2019Q3,Portugal,3399
+2019Q2,Portugal,3092
+2019Q1,Portugal,2987
+2018Q4,Portugal,2706
+2018Q3,Portugal,3025
+2018Q2,Portugal,2608
+2018Q1,Portugal,2412
+2017Q4,Portugal,2159
+2017Q3,Portugal,1816
+2017Q2,Portugal,2094
+2017Q1,Portugal,2144
+2016Q4,Portugal,2326
+2016Q3,Portugal,2006
+2016Q2,Portugal,1792
+2016Q1,Portugal,1785
+2015Q4,Portugal,1683
+2015Q3,Portugal,1627
+2015Q2,Portugal,1897
+2015Q1,Portugal,1941
+2014Q4,Portugal,2076
+2014Q3,Portugal,2031
+2014Q2,Portugal,2046
+2014Q1,Portugal,2160
+2013Q4,Portugal,2719
+2013Q3,Portugal,3089
+2013Q2,Portugal,3119
+2013Q1,Portugal,3824
+2012Q4,Portugal,4551
+2012Q3,Portugal,5023
+2012Q2,Portugal,4761
+2012Q1,Portugal,5349
+2011Q4,Portugal,6133
+2011Q3,Portugal,6717
+2011Q2,Portugal,6693
+2011Q1,Portugal,6839
+2010Q4,Portugal,8220
+2010Q3,Portugal,9981
+2010Q2,Portugal,8247
+2010Q1,Portugal,8994
+2009Q4,Portugal,11537
+2009Q3,Portugal,12573
+2009Q2,Portugal,12021
+2009Q1,Portugal,11784
+2026Q2,Continente,7056
+2026Q1,Continente,6638
+2025Q4,Continente,6823
+2025Q3,Continente,6177
+2025Q2,Continente,6308
+2025Q1,Continente,6676
+2024Q4,Continente,5657
+2024Q3,Continente,5678
+2024Q2,Continente,6574
+2024Q1,Continente,5315
+2023Q4,Continente,4860
+2023Q3,Continente,5362
+2023Q2,Continente,5495
+2023Q1,Continente,5634
+2022Q4,Continente,5135
+2022Q3,Continente,4859
+2022Q2,Continente,4893
+2022Q1,Continente,5175
+2021Q4,Continente,4962
+2021Q3,Continente,5093
+2021Q2,Continente,4352
+2021Q1,Continente,4672
+2020Q4,Continente,4195
+2020Q3,Continente,4138
+2020Q2,Continente,4209
+2020Q1,Continente,3623
+2019Q4,Continente,3230
+2019Q3,Continente,3252
+2019Q2,Continente,2954
+2019Q1,Continente,2876
+2018Q4,Continente,2587
+2018Q3,Continente,2866
+2018Q2,Continente,2529
+2018Q1,Continente,2304
+2017Q4,Continente,2057
+2017Q3,Continente,1741
+2017Q2,Continente,2026
+2017Q1,Continente,2016
+2016Q4,Continente,2209
+2016Q3,Continente,1936
+2016Q2,Continente,1709
+2016Q1,Continente,1690
+2015Q4,Continente,1603
+2015Q3,Continente,1558
+2015Q2,Continente,1766
+2015Q1,Continente,1859
+2014Q4,Continente,2011
+2014Q3,Continente,1937
+2014Q2,Continente,1939
+2014Q1,Continente,2068
+2013Q4,Continente,2592
+2013Q3,Continente,2930
+2013Q2,Continente,2881
+2013Q1,Continente,3499
+2012Q4,Continente,4321
+2012Q3,Continente,4759
+2012Q2,Continente,4568
+2012Q1,Continente,5135
+2011Q4,Continente,5746
+2011Q3,Continente,6439
+2011Q2,Continente,6375
+2011Q1,Continente,6473
+2010Q4,Continente,7629
+2010Q3,Continente,9453
+2010Q2,Continente,7925
+2010Q1,Continente,8124
+2009Q4,Continente,10804
+2009Q3,Continente,11924
+2009Q2,Continente,11228
+2009Q1,Continente,11226
+2026Q2,Norte,3416
+2026Q1,Norte,3273
+2025Q4,Norte,3336
+2025Q3,Norte,2810
+2025Q2,Norte,2884
+2025Q1,Norte,2843
+2024Q4,Norte,2654
+2024Q3,Norte,2542
+2024Q2,Norte,2819
+2024Q1,Norte,2555
+2023Q4,Norte,2317
+2023Q3,Norte,2400
+2023Q2,Norte,2606
+2023Q1,Norte,2644
+2022Q4,Norte,2284
+2022Q3,Norte,2221
+2022Q2,Norte,2170
+2022Q1,Norte,2205
+2021Q4,Norte,2261
+2021Q3,Norte,2524
+2021Q2,Norte,1781
+2021Q1,Norte,2149
+2020Q4,Norte,1892
+2020Q3,Norte,1891
+2020Q2,Norte,2021
+2020Q1,Norte,1605
+2019Q4,Norte,1441
+2019Q3,Norte,1399
+2019Q2,Norte,1134
+2019Q1,Norte,1029
+2018Q4,Norte,874
+2018Q3,Norte,1251
+2018Q2,Norte,1124
+2018Q1,Norte,826
+2017Q4,Norte,820
+2017Q3,Norte,672
+2017Q2,Norte,789
+2017Q1,Norte,802
+2016Q4,Norte,1052
+2016Q3,Norte,778
+2016Q2,Norte,677
+2016Q1,Norte,755
+2015Q4,Norte,685
+2015Q3,Norte,709
+2015Q2,Norte,738
+2015Q1,Norte,746
+2014Q4,Norte,810
+2014Q3,Norte,827
+2014Q2,Norte,898
+2014Q1,Norte,839
+2013Q4,Norte,1116
+2013Q3,Norte,1240
+2013Q2,Norte,1175
+2013Q1,Norte,1420
+2012Q4,Norte,1702
+2012Q3,Norte,1959
+2012Q2,Norte,1753
+2012Q1,Norte,1901
+2011Q4,Norte,2199
+2011Q3,Norte,2250
+2011Q2,Norte,2414
+2011Q1,Norte,2448
+2010Q4,Norte,2911
+2010Q3,Norte,3626
+2010Q2,Norte,2670
+2010Q1,Norte,2944
+2009Q4,Norte,3911
+2009Q3,Norte,4103
+2009Q2,Norte,3564
+2009Q1,Norte,3535
+2026Q2,Centro,1059
+2026Q1,Centro,845
+2025Q4,Centro,906
+2025Q3,Centro,1166
+2025Q2,Centro,945
+2025Q1,Centro,1148
+2024Q4,Centro,841
+2024Q3,Centro,905
+2024Q2,Centro,943
+2024Q1,Centro,857
+2023Q4,Centro,954
+2023Q3,Centro,673
+2023Q2,Centro,787
+2023Q1,Centro,850
+2022Q4,Centro,845
+2022Q3,Centro,855
+2022Q2,Centro,770
+2022Q1,Centro,816
+2021Q4,Centro,730
+2021Q3,Centro,831
+2021Q2,Centro,684
+2021Q1,Centro,613
+2020Q4,Centro,777
+2020Q3,Centro,708
+2020Q2,Centro,723
+2020Q1,Centro,454
+2019Q4,Centro,599
+2019Q3,Centro,638
+2019Q2,Centro,625
+2019Q1,Centro,605
+2018Q4,Centro,585
+2018Q3,Centro,518
+2018Q2,Centro,466
+2018Q1,Centro,524
+2017Q4,Centro,410
+2017Q3,Centro,310
+2017Q2,Centro,442
+2017Q1,Centro,597
+2016Q4,Centro,465
+2016Q3,Centro,402
+2016Q2,Centro,396
+2016Q1,Centro,368
+2015Q4,Centro,322
+2015Q3,Centro,326
+2015Q2,Centro,421
+2015Q1,Centro,376
+2014Q4,Centro,424
+2014Q3,Centro,469
+2014Q2,Centro,455
+2014Q1,Centro,430
+2013Q4,Centro,525
+2013Q3,Centro,661
+2013Q2,Centro,686
+2013Q1,Centro,697
+2012Q4,Centro,958
+2012Q3,Centro,929
+2012Q2,Centro,1034
+2012Q1,Centro,1078
+2011Q4,Centro,1331
+2011Q3,Centro,1416
+2011Q2,Centro,1292
+2011Q1,Centro,1185
+2010Q4,Centro,1559
+2010Q3,Centro,1727
+2010Q2,Centro,1558
+2010Q1,Centro,1427
+2009Q4,Centro,1821
+2009Q3,Centro,2020
+2009Q2,Centro,1953
+2009Q1,Centro,1912
+2026Q2,Oeste e Vale do Tejo,465
+2026Q1,Oeste e Vale do Tejo,486
+2025Q4,Oeste e Vale do Tejo,522
+2025Q3,Oeste e Vale do Tejo,504
+2025Q2,Oeste e Vale do Tejo,562
+2025Q1,Oeste e Vale do Tejo,417
+2024Q4,Oeste e Vale do Tejo,500
+2024Q3,Oeste e Vale do Tejo,562
+2024Q2,Oeste e Vale do Tejo,444
+2024Q1,Oeste e Vale do Tejo,479
+2023Q4,Oeste e Vale do Tejo,433
+2023Q3,Oeste e Vale do Tejo,430
+2023Q2,Oeste e Vale do Tejo,466
+2023Q1,Oeste e Vale do Tejo,422
+2022Q4,Oeste e Vale do Tejo,390
+2022Q3,Oeste e Vale do Tejo,378
+2022Q2,Oeste e Vale do Tejo,336
+2022Q1,Oeste e Vale do Tejo,405
+2021Q4,Oeste e Vale do Tejo,369
+2021Q3,Oeste e Vale do Tejo,303
+2021Q2,Oeste e Vale do Tejo,319
+2021Q1,Oeste e Vale do Tejo,321
+2020Q4,Oeste e Vale do Tejo,423
+2020Q3,Oeste e Vale do Tejo,387
+2020Q2,Oeste e Vale do Tejo,291
+2020Q1,Oeste e Vale do Tejo,282
+2019Q4,Oeste e Vale do Tejo,207
+2019Q3,Oeste e Vale do Tejo,218
+2019Q2,Oeste e Vale do Tejo,265
+2019Q1,Oeste e Vale do Tejo,215
+2018Q4,Oeste e Vale do Tejo,218
+2018Q3,Oeste e Vale do Tejo,266
+2018Q2,Oeste e Vale do Tejo,221
+2018Q1,Oeste e Vale do Tejo,281
+2017Q4,Oeste e Vale do Tejo,206
+2017Q3,Oeste e Vale do Tejo,171
+2017Q2,Oeste e Vale do Tejo,242
+2017Q1,Oeste e Vale do Tejo,174
+2016Q4,Oeste e Vale do Tejo,205
+2016Q3,Oeste e Vale do Tejo,201
+2016Q2,Oeste e Vale do Tejo,133
+2016Q1,Oeste e Vale do Tejo,182
+2015Q4,Oeste e Vale do Tejo,147
+2015Q3,Oeste e Vale do Tejo,130
+2015Q2,Oeste e Vale do Tejo,121
+2015Q1,Oeste e Vale do Tejo,156
+2014Q4,Oeste e Vale do Tejo,165
+2014Q3,Oeste e Vale do Tejo,164
+2014Q2,Oeste e Vale do Tejo,161
+2014Q1,Oeste e Vale do Tejo,241
+2013Q4,Oeste e Vale do Tejo,243
+2013Q3,Oeste e Vale do Tejo,240
+2013Q2,Oeste e Vale do Tejo,288
+2013Q1,Oeste e Vale do Tejo,271
+2012Q4,Oeste e Vale do Tejo,371
+2012Q3,Oeste e Vale do Tejo,459
+2012Q2,Oeste e Vale do Tejo,378
+2012Q1,Oeste e Vale do Tejo,453
+2011Q4,Oeste e Vale do Tejo,597
+2011Q3,Oeste e Vale do Tejo,639
+2011Q2,Oeste e Vale do Tejo,573
+2011Q1,Oeste e Vale do Tejo,657
+2010Q4,Oeste e Vale do Tejo,796
+2010Q3,Oeste e Vale do Tejo,828
+2010Q2,Oeste e Vale do Tejo,773
+2010Q1,Oeste e Vale do Tejo,658
+2009Q4,Oeste e Vale do Tejo,1001
+2009Q3,Oeste e Vale do Tejo,1182
+2009Q2,Oeste e Vale do Tejo,975
+2009Q1,Oeste e Vale do Tejo,887
+2026Q2,Grande Lisboa,1087
+2026Q1,Grande Lisboa,968
+2025Q4,Grande Lisboa,844
+2025Q3,Grande Lisboa,718
+2025Q2,Grande Lisboa,873
+2025Q1,Grande Lisboa,1110
+2024Q4,Grande Lisboa,652
+2024Q3,Grande Lisboa,677
+2024Q2,Grande Lisboa,1010
+2024Q1,Grande Lisboa,511
+2023Q4,Grande Lisboa,395
+2023Q3,Grande Lisboa,635
+2023Q2,Grande Lisboa,905
+2023Q1,Grande Lisboa,674
+2022Q4,Grande Lisboa,886
+2022Q3,Grande Lisboa,594
+2022Q2,Grande Lisboa,747
+2022Q1,Grande Lisboa,887
+2021Q4,Grande Lisboa,764
+2021Q3,Grande Lisboa,616
+2021Q2,Grande Lisboa,595
+2021Q1,Grande Lisboa,597
+2020Q4,Grande Lisboa,322
+2020Q3,Grande Lisboa,407
+2020Q2,Grande Lisboa,429
+2020Q1,Grande Lisboa,425
+2019Q4,Grande Lisboa,358
+2019Q3,Grande Lisboa,317
+2019Q2,Grande Lisboa,322
+2019Q1,Grande Lisboa,363
+2018Q4,Grande Lisboa,286
+2018Q3,Grande Lisboa,213
+2018Q2,Grande Lisboa,184
+2018Q1,Grande Lisboa,234
+2017Q4,Grande Lisboa,207
+2017Q3,Grande Lisboa,122
+2017Q2,Grande Lisboa,214
+2017Q1,Grande Lisboa,89
+2016Q4,Grande Lisboa,151
+2016Q3,Grande Lisboa,103
+2016Q2,Grande Lisboa,121
+2016Q1,Grande Lisboa,98
+2015Q4,Grande Lisboa,154
+2015Q3,Grande Lisboa,139
+2015Q2,Grande Lisboa,117
+2015Q1,Grande Lisboa,217
+2014Q4,Grande Lisboa,192
+2014Q3,Grande Lisboa,143
+2014Q2,Grande Lisboa,209
+2014Q1,Grande Lisboa,237
+2013Q4,Grande Lisboa,376
+2013Q3,Grande Lisboa,384
+2013Q2,Grande Lisboa,222
+2013Q1,Grande Lisboa,477
+2012Q4,Grande Lisboa,553
+2012Q3,Grande Lisboa,669
+2012Q2,Grande Lisboa,610
+2012Q1,Grande Lisboa,719
+2011Q4,Grande Lisboa,609
+2011Q3,Grande Lisboa,615
+2011Q2,Grande Lisboa,747
+2011Q1,Grande Lisboa,1009
+2010Q4,Grande Lisboa,905
+2010Q3,Grande Lisboa,1407
+2010Q2,Grande Lisboa,1122
+2010Q1,Grande Lisboa,978
+2009Q4,Grande Lisboa,1536
+2009Q3,Grande Lisboa,1635
+2009Q2,Grande Lisboa,1861
+2009Q1,Grande Lisboa,1998
+2026Q2,Península de Setúbal,549
+2026Q1,Península de Setúbal,477
+2025Q4,Península de Setúbal,643
+2025Q3,Península de Setúbal,472
+2025Q2,Península de Setúbal,566
+2025Q1,Península de Setúbal,651
+2024Q4,Península de Setúbal,441
+2024Q3,Península de Setúbal,470
+2024Q2,Península de Setúbal,561
+2024Q1,Península de Setúbal,446
+2023Q4,Península de Setúbal,400
+2023Q3,Península de Setúbal,486
+2023Q2,Península de Setúbal,412
+2023Q1,Península de Setúbal,492
+2022Q4,Península de Setúbal,361
+2022Q3,Península de Setúbal,408
+2022Q2,Península de Setúbal,409
+2022Q1,Península de Setúbal,484
+2021Q4,Península de Setúbal,432
+2021Q3,Península de Setúbal,384
+2021Q2,Península de Setúbal,556
+2021Q1,Península de Setúbal,530
+2020Q4,Península de Setúbal,410
+2020Q3,Península de Setúbal,420
+2020Q2,Península de Setúbal,399
+2020Q1,Península de Setúbal,415
+2019Q4,Península de Setúbal,316
+2019Q3,Península de Setúbal,282
+2019Q2,Península de Setúbal,296
+2019Q1,Península de Setúbal,334
+2018Q4,Península de Setúbal,393
+2018Q3,Península de Setúbal,344
+2018Q2,Península de Setúbal,186
+2018Q1,Península de Setúbal,204
+2017Q4,Península de Setúbal,181
+2017Q3,Península de Setúbal,203
+2017Q2,Península de Setúbal,109
+2017Q1,Península de Setúbal,181
+2016Q4,Península de Setúbal,171
+2016Q3,Península de Setúbal,121
+2016Q2,Península de Setúbal,113
+2016Q1,Península de Setúbal,148
+2015Q4,Península de Setúbal,111
+2015Q3,Península de Setúbal,75
+2015Q2,Península de Setúbal,155
+2015Q1,Península de Setúbal,108
+2014Q4,Península de Setúbal,74
+2014Q3,Península de Setúbal,72
+2014Q2,Península de Setúbal,69
+2014Q1,Península de Setúbal,137
+2013Q4,Península de Setúbal,108
+2013Q3,Península de Setúbal,112
+2013Q2,Península de Setúbal,177
+2013Q1,Península de Setúbal,212
+2012Q4,Península de Setúbal,209
+2012Q3,Península de Setúbal,317
+2012Q2,Península de Setúbal,279
+2012Q1,Península de Setúbal,285
+2011Q4,Península de Setúbal,299
+2011Q3,Península de Setúbal,639
+2011Q2,Península de Setúbal,454
+2011Q1,Península de Setúbal,443
+2010Q4,Península de Setúbal,451
+2010Q3,Península de Setúbal,568
+2010Q2,Península de Setúbal,539
+2010Q1,Península de Setúbal,757
+2009Q4,Península de Setúbal,831
+2009Q3,Península de Setúbal,968
+2009Q2,Península de Setúbal,995
+2009Q1,Península de Setúbal,887
+2026Q2,Alentejo,171
+2026Q1,Alentejo,192
+2025Q4,Alentejo,206
+2025Q3,Alentejo,163
+2025Q2,Alentejo,135
+2025Q1,Alentejo,163
+2024Q4,Alentejo,147
+2024Q3,Alentejo,172
+2024Q2,Alentejo,200
+2024Q1,Alentejo,130
+2023Q4,Alentejo,107
+2023Q3,Alentejo,197
+2023Q2,Alentejo,145
+2023Q1,Alentejo,131
+2022Q4,Alentejo,124
+2022Q3,Alentejo,149
+2022Q2,Alentejo,142
+2022Q1,Alentejo,129
+2021Q4,Alentejo,111
+2021Q3,Alentejo,140
+2021Q2,Alentejo,155
+2021Q1,Alentejo,143
+2020Q4,Alentejo,143
+2020Q3,Alentejo,131
+2020Q2,Alentejo,101
+2020Q1,Alentejo,176
+2019Q4,Alentejo,101
+2019Q3,Alentejo,120
+2019Q2,Alentejo,103
+2019Q1,Alentejo,90
+2018Q4,Alentejo,86
+2018Q3,Alentejo,105
+2018Q2,Alentejo,97
+2018Q1,Alentejo,92
+2017Q4,Alentejo,96
+2017Q3,Alentejo,70
+2017Q2,Alentejo,89
+2017Q1,Alentejo,57
+2016Q4,Alentejo,69
+2016Q3,Alentejo,79
+2016Q2,Alentejo,148
+2016Q1,Alentejo,64
+2015Q4,Alentejo,74
+2015Q3,Alentejo,70
+2015Q2,Alentejo,69
+2015Q1,Alentejo,84
+2014Q4,Alentejo,132
+2014Q3,Alentejo,130
+2014Q2,Alentejo,72
+2014Q1,Alentejo,65
+2013Q4,Alentejo,139
+2013Q3,Alentejo,162
+2013Q2,Alentejo,112
+2013Q1,Alentejo,117
+2012Q4,Alentejo,251
+2012Q3,Alentejo,174
+2012Q2,Alentejo,225
+2012Q1,Alentejo,319
+2011Q4,Alentejo,269
+2011Q3,Alentejo,218
+2011Q2,Alentejo,310
+2011Q1,Alentejo,291
+2010Q4,Alentejo,426
+2010Q3,Alentejo,274
+2010Q2,Alentejo,363
+2010Q1,Alentejo,367
+2009Q4,Alentejo,404
+2009Q3,Alentejo,518
+2009Q2,Alentejo,512
+2009Q1,Alentejo,437
+2026Q2,Algarve,309
+2026Q1,Algarve,397
+2025Q4,Algarve,366
+2025Q3,Algarve,344
+2025Q2,Algarve,343
+2025Q1,Algarve,344
+2024Q4,Algarve,422
+2024Q3,Algarve,350
+2024Q2,Algarve,597
+2024Q1,Algarve,337
+2023Q4,Algarve,254
+2023Q3,Algarve,541
+2023Q2,Algarve,174
+2023Q1,Algarve,421
+2022Q4,Algarve,245
+2022Q3,Algarve,254
+2022Q2,Algarve,319
+2022Q1,Algarve,249
+2021Q4,Algarve,295
+2021Q3,Algarve,295
+2021Q2,Algarve,262
+2021Q1,Algarve,319
+2020Q4,Algarve,228
+2020Q3,Algarve,194
+2020Q2,Algarve,245
+2020Q1,Algarve,266
+2019Q4,Algarve,208
+2019Q3,Algarve,278
+2019Q2,Algarve,209
+2019Q1,Algarve,240
+2018Q4,Algarve,145
+2018Q3,Algarve,169
+2018Q2,Algarve,251
+2018Q1,Algarve,143
+2017Q4,Algarve,137
+2017Q3,Algarve,193
+2017Q2,Algarve,141
+2017Q1,Algarve,116
+2016Q4,Algarve,96
+2016Q3,Algarve,252
+2016Q2,Algarve,121
+2016Q1,Algarve,75
+2015Q4,Algarve,110
+2015Q3,Algarve,109
+2015Q2,Algarve,145
+2015Q1,Algarve,172
+2014Q4,Algarve,214
+2014Q3,Algarve,132
+2014Q2,Algarve,75
+2014Q1,Algarve,119
+2013Q4,Algarve,85
+2013Q3,Algarve,131
+2013Q2,Algarve,221
+2013Q1,Algarve,305
+2012Q4,Algarve,277
+2012Q3,Algarve,252
+2012Q2,Algarve,289
+2012Q1,Algarve,380
+2011Q4,Algarve,442
+2011Q3,Algarve,662
+2011Q2,Algarve,585
+2011Q1,Algarve,440
+2010Q4,Algarve,581
+2010Q3,Algarve,1023
+2010Q2,Algarve,900
+2010Q1,Algarve,993
+2009Q4,Algarve,1300
+2009Q3,Algarve,1498
+2009Q2,Algarve,1368
+2009Q1,Algarve,1570
+2026Q2,Região Autónoma dos Açores,161
+2026Q1,Região Autónoma dos Açores,99
+2025Q4,Região Autónoma dos Açores,114
+2025Q3,Região Autónoma dos Açores,111
+2025Q2,Região Autónoma dos Açores,94
+2025Q1,Região Autónoma dos Açores,127
+2024Q4,Região Autónoma dos Açores,122
+2024Q3,Região Autónoma dos Açores,171
+2024Q2,Região Autónoma dos Açores,101
+2024Q1,Região Autónoma dos Açores,121
+2023Q4,Região Autónoma dos Açores,106
+2023Q3,Região Autónoma dos Açores,112
+2023Q2,Região Autónoma dos Açores,107
+2023Q1,Região Autónoma dos Açores,165
+2022Q4,Região Autónoma dos Açores,93
+2022Q3,Região Autónoma dos Açores,83
+2022Q2,Região Autónoma dos Açores,124
+2022Q1,Região Autónoma dos Açores,97
+2021Q4,Região Autónoma dos Açores,116
+2021Q3,Região Autónoma dos Açores,169
+2021Q2,Região Autónoma dos Açores,89
+2021Q1,Região Autónoma dos Açores,94
+2020Q4,Região Autónoma dos Açores,102
+2020Q3,Região Autónoma dos Açores,83
+2020Q2,Região Autónoma dos Açores,71
+2020Q1,Região Autónoma dos Açores,88
+2019Q4,Região Autónoma dos Açores,119
+2019Q3,Região Autónoma dos Açores,76
+2019Q2,Região Autónoma dos Açores,87
+2019Q1,Região Autónoma dos Açores,65
+2018Q4,Região Autónoma dos Açores,65
+2018Q3,Região Autónoma dos Açores,103
+2018Q2,Região Autónoma dos Açores,52
+2018Q1,Região Autónoma dos Açores,65
+2017Q4,Região Autónoma dos Açores,54
+2017Q3,Região Autónoma dos Açores,53
+2017Q2,Região Autónoma dos Açores,49
+2017Q1,Região Autónoma dos Açores,54
+2016Q4,Região Autónoma dos Açores,76
+2016Q3,Região Autónoma dos Açores,57
+2016Q2,Região Autónoma dos Açores,55
+2016Q1,Região Autónoma dos Açores,33
+2015Q4,Região Autónoma dos Açores,34
+2015Q3,Região Autónoma dos Açores,45
+2015Q2,Região Autónoma dos Açores,102
+2015Q1,Região Autónoma dos Açores,55
+2014Q4,Região Autónoma dos Açores,31
+2014Q3,Região Autónoma dos Açores,51
+2014Q2,Região Autónoma dos Açores,54
+2014Q1,Região Autónoma dos Açores,49
+2013Q4,Região Autónoma dos Açores,80
+2013Q3,Região Autónoma dos Açores,84
+2013Q2,Região Autónoma dos Açores,181
+2013Q1,Região Autónoma dos Açores,142
+2012Q4,Região Autónoma dos Açores,160
+2012Q3,Região Autónoma dos Açores,166
+2012Q2,Região Autónoma dos Açores,100
+2012Q1,Região Autónoma dos Açores,112
+2011Q4,Região Autónoma dos Açores,184
+2011Q3,Região Autónoma dos Açores,144
+2011Q2,Região Autónoma dos Açores,183
+2011Q1,Região Autónoma dos Açores,189
+2010Q4,Região Autónoma dos Açores,131
+2010Q3,Região Autónoma dos Açores,167
+2010Q2,Região Autónoma dos Açores,126
+2010Q1,Região Autónoma dos Açores,153
+2009Q4,Região Autónoma dos Açores,248
+2009Q3,Região Autónoma dos Açores,257
+2009Q2,Região Autónoma dos Açores,459
+2009Q1,Região Autónoma dos Açores,205
+2026Q2,Região Autónoma da Madeira,220
+2026Q1,Região Autónoma da Madeira,194
+2025Q4,Região Autónoma da Madeira,175
+2025Q3,Região Autónoma da Madeira,200
+2025Q2,Região Autónoma da Madeira,262
+2025Q1,Região Autónoma da Madeira,234
+2024Q4,Região Autónoma da Madeira,399
+2024Q3,Região Autónoma da Madeira,145
+2024Q2,Região Autónoma da Madeira,150
+2024Q1,Região Autónoma da Madeira,233
+2023Q4,Região Autónoma da Madeira,94
+2023Q3,Região Autónoma da Madeira,162
+2023Q2,Região Autónoma da Madeira,109
+2023Q1,Região Autónoma da Madeira,74
+2022Q4,Região Autónoma da Madeira,255
+2022Q3,Região Autónoma da Madeira,78
+2022Q2,Região Autónoma da Madeira,159
+2022Q1,Região Autónoma da Madeira,96
+2021Q4,Região Autónoma da Madeira,102
+2021Q3,Região Autónoma da Madeira,135
+2021Q2,Região Autónoma da Madeira,68
+2021Q1,Região Autónoma da Madeira,74
+2020Q4,Região Autónoma da Madeira,153
+2020Q3,Região Autónoma da Madeira,60
+2020Q2,Região Autónoma da Madeira,64
+2020Q1,Região Autónoma da Madeira,137
+2019Q4,Região Autónoma da Madeira,127
+2019Q3,Região Autónoma da Madeira,71
+2019Q2,Região Autónoma da Madeira,51
+2019Q1,Região Autónoma da Madeira,46
+2018Q4,Região Autónoma da Madeira,54
+2018Q3,Região Autónoma da Madeira,56
+2018Q2,Região Autónoma da Madeira,27
+2018Q1,Região Autónoma da Madeira,43
+2017Q4,Região Autónoma da Madeira,48
+2017Q3,Região Autónoma da Madeira,22
+2017Q2,Região Autónoma da Madeira,19
+2017Q1,Região Autónoma da Madeira,74
+2016Q4,Região Autónoma da Madeira,41
+2016Q3,Região Autónoma da Madeira,13
+2016Q2,Região Autónoma da Madeira,28
+2016Q1,Região Autónoma da Madeira,62
+2015Q4,Região Autónoma da Madeira,46
+2015Q3,Região Autónoma da Madeira,24
+2015Q2,Região Autónoma da Madeira,29
+2015Q1,Região Autónoma da Madeira,27
+2014Q4,Região Autónoma da Madeira,34
+2014Q3,Região Autónoma da Madeira,43
+2014Q2,Região Autónoma da Madeira,53
+2014Q1,Região Autónoma da Madeira,43
+2013Q4,Região Autónoma da Madeira,47
+2013Q3,Região Autónoma da Madeira,75
+2013Q2,Região Autónoma da Madeira,57
+2013Q1,Região Autónoma da Madeira,183
+2012Q4,Região Autónoma da Madeira,70
+2012Q3,Região Autónoma da Madeira,98
+2012Q2,Região Autónoma da Madeira,93
+2012Q1,Região Autónoma da Madeira,102
+2011Q4,Região Autónoma da Madeira,203
+2011Q3,Região Autónoma da Madeira,134
+2011Q2,Região Autónoma da Madeira,135
+2011Q1,Região Autónoma da Madeira,177
+2010Q4,Região Autónoma da Madeira,460
+2010Q3,Região Autónoma da Madeira,361
+2010Q2,Região Autónoma da Madeira,196
+2010Q1,Região Autónoma da Madeira,717
+2009Q4,Região Autónoma da Madeira,485
+2009Q3,Região Autónoma da Madeira,392
+2009Q2,Região Autónoma da Madeira,334
+2009Q1,Região Autónoma da Madeira,353

@@ -1,0 +1,5 @@
+version,shared rows,judged rounds run,ridge vs A,ridge vs ref,ridge passes vs A,ridge passes vs ref,gb vs A,gb vs ref,gb passes vs A,gb passes vs ref
+main,88,4,-0.1468430152883129,-0.24311914134815615,False,False,-0.01876735168289123,-0.15226313111296963,False,False
+chg_credit_standards only (forecast without knowing the future),88,4,-0.10796628592288027,-0.20097875614902616,False,False,-0.012883023305704011,-0.1456077405282652,False,False
+chg_credit_standards one quarter earlier (publication lag),88,4,-0.16162384931646545,-0.25914080905728665,False,False,-0.05295457140375781,-0.19093012684515553,False,False
+ridge alpha = 10 (Model A also at alpha = 10),88,4,-0.08433924079029098,-0.08780608620173691,False,False,-0.01876735168289123,-0.15226313111296963,False,False

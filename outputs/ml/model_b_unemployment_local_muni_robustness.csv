@@ -1,0 +1,7 @@
+version,shared rows,judged rounds run,ridge vs A,ridge vs A passes,ridge vs ref,ridge vs ref passes,gb vs A,gb vs A passes,gb vs ref,gb vs ref passes
+"Part II for comparison: regional rate, dense set",658,4,0.03452775894711024,False,0.12059637282228641,True,0.026183333864669978,False,0.08201485289507127,False
+"main: local variable, dense set",658,4,0.0020484196610063288,False,0.09101245775768885,False,-0.031550309348528094,False,0.027591234157572697,False
+chg_unemployment only,658,4,-0.03464312024608285,False,0.0575918456375083,False,-0.003627533391612481,False,0.053913122543517655,False
+ridge alpha = 10 (municipal Model A also at alpha = 10),658,4,0.0010215164092143292,False,0.09498848518111469,False,-0.031550309348528316,False,0.027591234157572697,False
+all mainland municipalities,1350,4,-0.023270590055594287,False,0.061633779308417624,False,-0.044593607270387414,False,0.007491986763782932,False
+population held fixed at 2016,658,4,0.011095197200994167,False,0.09925274540620688,False,-0.012723287576129838,False,0.0453388523205186,False

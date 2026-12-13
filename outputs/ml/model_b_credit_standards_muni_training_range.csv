@@ -1,0 +1,11 @@
+round,column,training dates,training min,training max,test min,test max,test rows outside,share outside,furthest outside (training SDs)
+2022,fwd_credit_standards,9,0.0,30.0,0.0,15.0,0 of 144,0.0,0.0
+2022,chg_credit_standards,9,0.0,20.0,0.0,25.0,37 of 144,0.2569444444444444,0.557710846460284
+2023,fwd_credit_standards,13,0.0,30.0,0.0,15.0,0 of 145,0.0,0.0
+2023,chg_credit_standards,13,0.0,30.0,0.0,15.0,0 of 145,0.0,0.0
+2024,fwd_credit_standards,17,0.0,30.0,-5.0,0.0,37 of 148,0.25,0.46391943599680235
+2024,chg_credit_standards,17,0.0,30.0,0.0,15.0,0 of 148,0.0,0.0
+2025,fwd_credit_standards,21,0.0,30.0,-10.0,-5.0,148 of 148,1.0,1.0047804764345387
+2025,chg_credit_standards,21,0.0,30.0,-5.0,0.0,37 of 148,0.25,0.45962092174352975
+2026,fwd_credit_standards,25,-5.0,30.0,-5.0,5.0,0 of 73,0.0,0.0
+2026,chg_credit_standards,25,0.0,30.0,-10.0,-5.0,73 of 73,1.0,0.9827118917508662

@@ -1,0 +1,7 @@
+version,shared rows,judged rounds run,ridge vs A,ridge vs ref,ridge passes vs A,ridge passes vs ref,gb vs A,gb vs ref,gb passes vs A,gb passes vs ref
+main,88,4,-0.9096518519099761,-1.0699648851446755,False,False,-0.04276782839645943,-0.17940854797433392,False,False
+chg_rate only (forecast without knowing the future),88,4,-0.23944027151816005,-0.3434898286359056,False,False,0.059690560321357,-0.06352436342742962,False,False
+chg_rate one quarter earlier (publication lag),88,4,-1.458087425456287,-1.66444098185812,False,False,-0.030996244712577337,-0.1660944563406137,False,False
+ridge alpha = 10 (Model A also at alpha = 10),88,4,-0.9373413162112689,-0.9435353767043821,False,False,-0.04276782839645965,-0.17940854797433392,False,False
+"rate on new operations, renegotiations included (BPstat 12533735)",88,4,-0.9855783592171854,-1.1522653336900017,False,False,-0.014379654778379214,-0.14730048545572894,False,False
+"6-month Euribor in place of the mortgage rate (ECB, added 11 Dec 2026)",88,4,-0.9548523323742422,-1.1189598929305813,False,False,-0.0740000771621716,-0.21473336349284344,False,False

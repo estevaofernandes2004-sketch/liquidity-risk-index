@@ -1,0 +1,6 @@
+component,source,raw level vs price change,quarters
+absorption_time,SIR,-0.23853098172664675,210
+pct_repriced,SIR,-0.06299806482520284,210
+revision_rate,SIR,0.2270465584397097,207
+discount,SIR,0.5131687058763014,210
+turnover,INE transactions,0.4081762722016964,210

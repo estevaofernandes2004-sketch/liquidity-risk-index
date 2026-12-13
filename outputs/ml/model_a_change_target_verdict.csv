@@ -1,0 +1,3 @@
+against,model,average RMSE,comparison RMSE,improvement,rounds better,passes,DM statistic,p-value,significant 5%
+simple reference,ridge_change,0.11523754421408024,0.10994214977585204,-0.04816528009525323,2 of 4,False,0.28436140246070873,0.6099892832774965,False
+Model A ridge (level),ridge_change,0.11523754421408024,0.1191716643040014,0.03301221068697513,4 of 4,False,-4.161606137189283,0.000417636963278928,True

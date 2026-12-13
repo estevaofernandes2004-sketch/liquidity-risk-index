@@ -1,0 +1,4 @@
+sir_region,scenario date,shock (SD),fwd_unemployment,outside training range,"ridge change, mean"
+AM Lisboa,2026Q2,1,1.7247804602567125,False,0.017708340815671086
+AM Porto,2026Q2,1,1.7247804602567125,False,0.017651698755647247
+Algarve,2026Q2,1,1.7247804602567125,False,0.017709566235745784

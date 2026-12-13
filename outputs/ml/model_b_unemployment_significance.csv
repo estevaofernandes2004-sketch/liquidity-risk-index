@@ -1,0 +1,13 @@
+Newey–West window,Diebold–Mariano p,Clark–West p,level,model,forecast dates,dates where the model is better,rounds where the model is better,"sign test on the rounds, p"
+window 0,0.001575960188399156,4.026084126951268e-05,regional,ridge,16,13 of 16,4 of 4,0.0625
+window 3 (used),0.0003995766504683123,4.4417714140099207e-07,regional,ridge,16,13 of 16,4 of 4,0.0625
+window 5,5.052026288019526e-05,3.0435824971419834e-09,regional,ridge,16,13 of 16,4 of 4,0.0625
+window 0,0.013117062443962157,0.0009718160513688678,regional,gb,16,12 of 16,3 of 4,0.3125
+window 3 (used),0.043482581120707395,0.005557715281582554,regional,gb,16,12 of 16,3 of 4,0.3125
+window 5,0.02758592132880068,0.0019230099309710535,regional,gb,16,12 of 16,3 of 4,0.3125
+window 0,0.023111281568951345,0.0021232923125769076,"municipal, regional rate",ridge,16,12 of 16,4 of 4,0.0625
+window 3 (used),0.038704399303865857,0.01341788195483895,"municipal, regional rate",ridge,16,12 of 16,4 of 4,0.0625
+window 5,0.0440965103330885,0.018425406249398257,"municipal, regional rate",ridge,16,12 of 16,4 of 4,0.0625
+window 0,0.15075389817253626,0.005448191032986105,"municipal, regional rate",gb,16,12 of 16,3 of 4,0.3125
+window 3 (used),0.2364092172898617,0.028980640342335495,"municipal, regional rate",gb,16,12 of 16,3 of 4,0.3125
+window 5,0.2615910887044538,0.045522580542692426,"municipal, regional rate",gb,16,12 of 16,3 of 4,0.3125
